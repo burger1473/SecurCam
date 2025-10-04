@@ -1,0 +1,295 @@
+{% extends 'base.html' %}
+
+{# 1. Título de la página #}
+{% block title %}SecurCam - Definir Zona{% endblock %}
+
+{# 2. CSS y Estilos específicos (va en el HEAD) #}
+{% block head_scripts %}
+<style>
+    /* Nota: Los estilos globales ya están en style.css (en base.html). 
+       Solo incluimos los estilos específicos de esta página aquí. 
+       Asegúrate de que las variables CSS como --primary-color y --bg-dark 
+       estén definidas en tu style.css o las incluyes aquí. */
+
+    :root {
+        --primary-color: #4CAF50; 
+        --secondary-color: #0d6efd;
+        --bg-dark: #1e2124; 
+        --card-dark: #282b30; 
+        --text-light: #f5f5f5; 
+        --text-muted: #a6a6a6;
+    }
+    
+    /* Nota: Si el body ya está estilizado en style.css, esta parte 
+       podría ser redundante o generar conflictos. Lo dejo para 
+       mantener la funcionalidad original de tus estilos. */
+    body {
+        background-color: var(--bg-dark);
+        font-family: 'Inter', sans-serif;
+        color: var(--text-light);
+    }
+    .card {
+        background-color: var(--card-dark);
+        border: none;
+        border-radius: 12px;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+        margin-bottom: 25px;
+    }
+
+    .btn-primary-custom {
+        background-color: var(--primary-color);
+        border-color: var(--primary-color);
+    }
+    .btn-primary-custom:hover {
+        background-color: #388E3C;
+        border-color: #388E3C;
+    }
+
+    /* Contenedor del video/canvas */
+    .video-container {
+        position: relative;
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        overflow: hidden;
+        line-height: 0; 
+    }
+
+    /* Estilo del Canvas para dibujar el polígono */
+    #polygon-canvas {
+        position: absolute;
+        top: 0;
+        left: 0;
+        pointer-events: auto;
+    }
+</style>
+{% endblock %}
+
+
+{# 3. Contenido principal (dentro del div.container de base.html) #}
+{% block content %}
+<div class="row pt-4 pb-4">
+    <div class="col-12">
+        {# Eliminé el div.container redundante que estaba en tu código original #}
+        <h1 class="display-6" style="font-weight: 300;">Definir Zona de <span style="font-weight: 700; color: var(--primary-color);">Detección</span></h1>
+        <p class="text-muted">Haga clic en el video para dibujar el polígono de detección de movimiento. Las coordenadas se guardarán de forma **relativa** para evitar problemas de resolución.</p>
+    </div>
+</div>
+
+<div class="card p-3">
+    <div class="card-body">
+        <div class="row">
+            <div class="col-md-9 mb-3">
+                <h5 class="mb-3 text-white"><i class="fas fa-video me-2"></i> Feed de la Cámara (ID: {{ camera_id + 1 }} - {{ camera_name }})</h5>
+                
+                <div class="video-container">
+                    <img id="camera-feed" class="img-fluid" 
+                         src="{{ url_for('camera_feed', camera_id=camera_id) }}" 
+                         alt="Feed de la Cámara">
+                    
+                    <canvas id="polygon-canvas"></canvas>
+                </div>
+            </div>
+            
+            <div class="col-md-3">
+                <h5 class="mb-3 text-white"><i class="fas fa-cogs me-2"></i> Controles</h5>
+                <button class="btn btn-primary-custom w-100 mb-2" onclick="savePolygon()">
+                    <i class="fas fa-save me-1"></i> Guardar Polígono
+                </button>
+                <button class="btn btn-warning w-100 mb-2 text-dark" onclick="resetPolygon()">
+                    <i class="fas fa-redo me-1"></i> Reiniciar Puntos
+                </button>
+                <hr>
+                <p class="text-muted">Puntos del Polígono (Fraccionarios X, Y):</p>
+                <div id="points-list" style="max-height: 200px; overflow-y: auto; font-size: 0.9em;">
+                    <span class="text-muted">Ningún punto agregado.</span>
+                </div>
+                <hr>
+                <a href="{{ url_for('camera_management') }}" class="btn btn-secondary w-100">
+                    <i class="fas fa-arrow-left me-1"></i> Volver a Gestión
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+
+{# 4. Scripts de JavaScript (va al final del BODY) #}
+{% block scripts %}
+{# El script de Bootstrap ya está en base.html, no necesitas incluirlo de nuevo. #}
+
+<script>
+    const cameraId = {{ camera_id }};
+    const cameraFeed = document.getElementById('camera-feed');
+    const canvas = document.getElementById('polygon-canvas');
+    const ctx = canvas.getContext('2d');
+    const pointsList = document.getElementById('points-list');
+
+    let points = [];
+    // Jinja convierte la lista Python a array de JS
+    const existingPolygon = {{ existing_polygon | tojson }}; 
+
+    // --------------------------------------------------------
+    // Funciones de Inicialización y Dibujo
+    // --------------------------------------------------------
+
+    function setupCanvas() {
+        // 1. Establece el tamaño del Canvas al tamaño ACTUAL del feed en pantalla
+        canvas.width = cameraFeed.offsetWidth;
+        canvas.height = cameraFeed.offsetHeight;
+
+        // 2. Dibuja el polígono ESCALADO
+        drawPolygon();
+    }
+
+    function drawPolygon() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        
+        if (points.length < 1) {
+            updatePointsList();
+            return;
+        }
+
+        // Configuración de la línea: ¡ROJO!
+        ctx.strokeStyle = 'rgba(255, 0, 0, 0.9)'; 
+        ctx.lineWidth = 2; 
+        ctx.fillStyle = 'rgba(255, 0, 0, 0.2)'; // Relleno rojo semitransparente
+        
+        ctx.beginPath();
+        
+        // --- LÓGICA DE ESCALADO ---
+        // Multiplicamos las coordenadas fraccionarias por la dimensión actual del Canvas
+        
+        // Punto de inicio (Escalado)
+        const startX = points[0].x * canvas.width;
+        const startY = points[0].y * canvas.height;
+        ctx.moveTo(startX, startY);
+
+        for (let i = 1; i < points.length; i++) {
+            const nextX = points[i].x * canvas.width;
+            const nextY = points[i].y * canvas.height;
+            ctx.lineTo(nextX, nextY);
+        }
+
+        if (points.length > 1) {
+             ctx.closePath(); 
+        }
+        
+        // Dibuja el relleno y el contorno
+        ctx.fill();
+        ctx.stroke();
+
+        // Dibuja los puntos (escalados)
+        points.forEach(point => {
+            const drawX = point.x * canvas.width;
+            const drawY = point.y * canvas.height;
+            ctx.fillStyle = 'white'; // Color contrastante para los puntos
+            ctx.beginPath();
+            ctx.arc(drawX, drawY, 5, 0, Math.PI * 2);
+            ctx.fill();
+        });
+
+        updatePointsList();
+    }
+
+    function updatePointsList() {
+        pointsList.innerHTML = '';
+        if (points.length === 0) {
+            pointsList.innerHTML = '<span class="text-muted">Ningún punto agregado.</span>';
+            return;
+        }
+        points.forEach((point, index) => {
+            const div = document.createElement('div');
+            div.className = 'text-light border-bottom border-secondary-subtle py-1';
+            // Muestra las coordenadas fraccionarias con 3 decimales
+            div.textContent = `Punto ${index + 1}: (${point.x.toFixed(3)}, ${point.y.toFixed(3)})`; 
+            pointsList.appendChild(div);
+        });
+    }
+
+
+    // --------------------------------------------------------
+    // Manejo de Eventos
+    // --------------------------------------------------------
+
+    // Manejar clic en el contenedor (Canvas) para agregar puntos
+    canvas.addEventListener('click', function(event) {
+        // Obtener la posición del clic relativa al Canvas/Video en píxeles
+        const rect = canvas.getBoundingClientRect();
+        const pixelX = event.clientX - rect.left;
+        const pixelY = event.clientY - rect.top;
+
+        // --- LÓGICA DE CONVERSIÓN A FRACCIONES ---
+        // Convierte las coordenadas de píxeles a un valor entre 0.0 y 1.0
+        const fractionalX = pixelX / canvas.width;
+        const fractionalY = pixelY / canvas.height;
+
+        // Guardamos las coordenadas FRACCIONARIAS (independientes de la resolución)
+        points.push({ x: fractionalX, y: fractionalY });
+        drawPolygon();
+    });
+
+    // Asegura que el canvas se redimensione si el video lo hace
+    window.addEventListener('resize', setupCanvas);
+
+    // Esperar a que la imagen de la cámara cargue para obtener dimensiones y setup
+    cameraFeed.onload = function() {
+        setupCanvas();
+        
+        // Carga y dibuja el polígono existente
+        if (existingPolygon && existingPolygon.length > 0) {
+            points = existingPolygon;
+            drawPolygon();
+        }
+    };
+    
+    // Si la imagen ya está en caché, puede que onload no se dispare
+    if (cameraFeed.complete) {
+        setupCanvas();
+    }
+
+
+    // --------------------------------------------------------
+    // Controles de Usuario
+    // --------------------------------------------------------
+
+    function resetPolygon() {
+        if (confirm("¿Está seguro de que desea reiniciar el polígono? Se eliminarán todos los puntos.")) {
+            points = [];
+            drawPolygon();
+            updatePointsList();
+        }
+    }
+
+    function savePolygon() {
+        if (points.length < 3) {
+            alert('Necesitas al menos 3 puntos para formar un polígono.');
+            return;
+        }
+
+        // Enviamos las coordenadas FRACCIONARIAS al servidor
+        fetch(`/save-zone/${cameraId}`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ polygon: points })
+        })
+        .then(response => response.json())
+        .then(data => {
+            if (data.success) {
+                // Usa la función de Flask para los mensajes flash si es posible
+                alert(data.message); 
+            } else {
+                alert('Error al guardar: ' + data.message);
+            }
+        })
+        .catch(error => {
+            console.error('Error:', error);
+            alert('Error de conexión al guardar la zona.');
+        });
+    }
+</script>
+
+{% endblock %}

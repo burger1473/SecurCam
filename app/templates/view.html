@@ -1,0 +1,218 @@
+{% extends 'base.html' %}
+
+{# 1. Título de la página #}
+{% block title %}SecurCam - Monitoreo en Vivo{% endblock %}
+
+{# 2. CSS y Estilos específicos (va en el HEAD a través de block head_scripts) #}
+{% block head_scripts %}
+<style>
+    /* Nota: Muchas de las reglas globales (body, :root) deberían estar en 
+       static/css/style.css, pero las mantengo aquí si son específicas. 
+       Asegúrate de que las variables CSS como --primary-color y --bg-dark 
+       estén definidas correctamente. */
+    :root {
+        --primary-color: #4CAF50; /* Verde vibrante */
+        --bg-dark: #1e2124; /* Fondo oscuro principal */
+        --card-dark: #282b30; /* Fondo de tarjetas */
+        --text-light: #f5f5f5; 
+    }
+    
+    /* Estilo de la Tarjeta de Cámara */
+    .camera-card {
+        background-color: var(--card-dark);
+        border: none;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+        overflow: hidden; 
+        transition: transform 0.3s ease-in-out;
+        margin-bottom: 20px; 
+    }
+    .camera-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 15px rgba(76, 175, 80, 0.2); 
+    }
+    
+    .camera-header {
+        padding: 10px 15px;
+        background-color: rgba(0, 0, 0, 0.2);
+        font-weight: 500;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    /* Contenedor del stream/placeholder */
+    .camera-stream {
+        position: relative;
+        background-color: #000; 
+        min-height: 200px; /* Altura mínima para asegurar un espacio uniforme */
+    }
+    
+    .camera-stream img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    
+    /* === REGLAS CRÍTICAS PARA PANTALLA COMPLETA (Optimizadas para Móviles) === */
+    /* Estas deben apuntar a la imagen que contiene el feed. */
+    .camera-stream img:fullscreen,
+    .camera-stream img:-webkit-full-screen,
+    .camera-stream img:-moz-full-screen,
+    .camera-stream img:-ms-fullscreen {
+        /* Fuerza a que el elemento ocupe todo el viewport */
+        width: 100vw !important; 
+        height: 100vh !important; 
+        /* Centra y asegura que la imagen se vea completa */
+        object-fit: contain !important; 
+        background-color: #000 !important; 
+        /* Asegura que no haya márgenes/bordes indeseados */
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .camera-status {
+        font-size: 0.9em;
+        color: var(--primary-color);
+    }
+    /* Elimino .container-fluid que estaba afectando el padding superior
+       ya que base.html ya tiene el padding adecuado con su estructura. */
+</style>
+{% endblock %}
+
+
+{# 3. Contenido principal (dentro del div.container de base.html) #}
+{% block content %}
+<h1 class="mb-4 display-6" style="font-weight: 300;">Monitoreo <span style="font-weight: 600; color: var(--primary-color);">En Vivo</span></h1>
+    
+<div class="row camera-container">
+    {# Usando 'cameras' que debe ser pasado desde la ruta de Flask #}
+    {% for index, camera in cameras %}
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card camera-card">
+                
+                <div class="camera-header">
+                    <span><i class="fas fa-camera me-2"></i> {{ camera.get_name() }}</span>
+                    <span class="camera-status">
+                        {% if camera.is_connected() %}
+                            <i class="fas fa-circle text-success me-1"></i> EN VIVO
+                        {% else %}
+                            <i class="fas fa-circle text-danger me-1"></i> Desconectada
+                        {% endif %}
+                    </span>
+                </div>
+
+                <div class="camera-stream">
+                    {% if camera.is_connected() %}
+                        <img 
+                            id="camera-stream-{{ index }}"
+                            src="{{ url_for('camera_feed', camera_id=index) }}" 
+                            alt="Cámara {{ index + 1 }}" 
+                            onerror="this.onerror=null; this.src='{{ url_for('static', filename='images/placeholder_offline.png') }}';"
+                            tabindex="0">
+                    {% else %}
+                        <div style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background-color: #1a1a1a; padding: 20px; min-height: 200px;">
+                            <i class="fas fa-exclamation-triangle fa-3x text-danger mb-3"></i>
+                            <p class="mb-0 text-muted">Cámara desconectada o inaccesible.</p>
+                            <small class="text-muted">Revise la configuración de red.</small>
+                        </div>
+                    {% endif %}
+                </div>
+
+                <div class="p-3 text-center">
+                    <button 
+                        class="btn btn-sm w-100 {% if camera.is_connected() %}btn-outline-light{% else %}btn-outline-secondary{% endif %}" 
+                        data-camera-id="camera-stream-{{ index }}"
+                        {% if not camera.is_connected() %}disabled{% endif %}
+                    >
+                        <i class="fas fa-expand"></i> Pantalla Completa
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    {% endfor %}
+</div>
+
+{% endblock %}
+
+{# 4. Scripts de JavaScript (va al final del BODY) #}
+{% block scripts %}
+
+<script>
+    // Función principal para manejar el modo de pantalla completa
+    function toggleFullscreen(elementId) {
+        const element = document.getElementById(elementId);
+
+        if (!element) return;
+
+        // Función auxiliar para obtener el elemento actual en fullscreen
+        const getFullscreenElement = () => 
+            document.fullscreenElement || 
+            document.mozFullScreenElement || 
+            document.webkitFullscreenElement || 
+            document.msFullscreenElement;
+
+        const exitFullscreen = () => {
+            if (document.exitFullscreen) {
+                document.exitFullscreen();
+            } else if (document.mozCancelFullScreen) {
+                document.mozCancelFullScreen();
+            } else if (document.webkitExitFullscreen) {
+                document.webkitExitFullscreen();
+            } else if (document.msExitFullscreen) {
+                document.msExitFullscreen();
+            }
+        };
+
+        const enterFullscreen = (el) => {
+             if (el.requestFullscreen) {
+                el.requestFullscreen();
+            } else if (el.mozRequestFullScreen) {
+                el.mozRequestFullScreen();
+            } else if (el.webkitRequestFullscreen) {
+                el.webkitRequestFullscreen();
+            } else if (el.msRequestFullscreen) {
+                el.msRequestFullscreen();
+            }
+        };
+
+
+        if (getFullscreenElement()) {
+            exitFullscreen();
+        } else {
+            enterFullscreen(element);
+        }
+    }
+
+    // *** Manejador de Eventos para Pantalla Completa ***
+    document.addEventListener('DOMContentLoaded', () => {
+        const fullscreenButtons = document.querySelectorAll('.camera-card button');
+        
+        fullscreenButtons.forEach(button => {
+            const elementId = button.getAttribute('data-camera-id');
+
+            if (elementId) {
+                // 1. Manejador Touch (Mejor para dispositivos móviles)
+                button.addEventListener('touchstart', (e) => {
+                    // Previene el zoom/scroll táctil
+                    e.preventDefault(); 
+                    if (!button.disabled) {
+                        toggleFullscreen(elementId);
+                    }
+                });
+
+                // 2. Manejador Click (Fallback/Desktop)
+                button.addEventListener('click', (e) => {
+                    e.preventDefault(); 
+                    if (!button.disabled) {
+                        toggleFullscreen(elementId);
+                    }
+                });
+            }
+        });
+    });
+
+</script>
+
+{% endblock %}

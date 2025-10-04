@@ -1,0 +1,187 @@
+:root {
+            --primary-color: #4CAF50; /* Un verde vibrante */
+            --secondary-color: #0d6efd;
+            --bg-dark: #1e2124; /* Fondo oscuro principal */
+            --card-dark: #282b30; /* Fondo de tarjetas */
+            --text-light: #f5f5f5; /* Texto claro */
+            --text-muted: #a6a6a6; /* Texto secundario/desactivado */
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            font-family: 'Inter', sans-serif;
+            color: var(--text-light); /* Asegura que el texto principal es visible */
+        }
+
+        .navbar-dark {
+            background-color: var(--card-dark) !important;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .navbar-brand {
+            font-weight: 600;
+            color: var(--primary-color) !important;
+        }
+        .nav-link {
+            color: var(--text-light) !important;
+            border-radius: 5px;
+            padding: 0.5rem 1rem;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: white !important;
+            background-color: rgba(76, 175, 80, 0.2); 
+        }
+        .nav-link.active {
+            border-bottom: 2px solid var(--primary-color);
+        }
+
+        .container-fluid {
+            padding-top: 20px;
+        }
+        
+        /* Estilos de Tarjetas y Botones */
+        .card {
+            background-color: var(--card-dark);
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+            margin-bottom: 25px;
+        }
+        .card-header {
+            background-color: var(--card-dark);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .card-header h5 {
+            color: var(--text-light) !important; /* Fix: Asegura que el título del card-header sea visible */
+        }
+
+        .btn-primary-custom {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+        .btn-primary-custom:hover {
+            background-color: #388E3C;
+            border-color: #388E3C;
+            box-shadow: 0 4px 10px rgba(76, 175, 80, 0.4);
+        }
+
+        /* Estilos de Formulario (Corrección de color de texto) */
+        .form-label {
+            color: var(--text-light); /* Fix: Asegura que las etiquetas (labels) sean visibles */
+        }
+        .form-text {
+            color: var(--text-muted) !important; /* Fix: Asegura que el texto de ayuda sea visible */
+        }
+        .text-muted {
+            color: var(--text-muted) !important; /* Fix: Asegura que el texto gris, como el del rango, sea visible */
+        }
+        .form-check-label {
+            color: #000; /* Asegura que los labels de los checkboxes sean visibles */
+        }
+        .form-control, .form-select, .form-range {
+            background-color: #3b3e42; /* Un poco más claro que el fondo de la tarjeta */
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text-light); /* Asegura que el texto que escribes es claro */
+        }
+        .form-control:focus, .form-range:focus {
+            background-color: #3b3e42;
+            color: var(--text-light);
+            box-shadow: 0 0 0 0.25rem rgba(76, 175, 80, 0.25);
+            border-color: var(--primary-color);
+        }
+
+        /* Estilos de la Lista de Cámaras */
+        .camera-item {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 15px 0;
+        }
+        .camera-item:last-child {
+            border-bottom: none;
+        }
+        .camera-item-title {
+            font-weight: 600;
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+        .camera-item-details {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+        .badge {
+            font-size: 0.75em;
+            font-weight: 500;
+            margin-right: 5px;
+        }
+
+        /* Estilo de la Tarjeta de Cámara */
+        .camera-card {
+            background-color: var(--card-dark);
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+            overflow: hidden; 
+            transition: transform 0.3s ease-in-out;
+            margin-bottom: 20px; 
+        }
+        .camera-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(76, 175, 80, 0.2); 
+        }
+        
+        .camera-header {
+            padding: 10px 15px;
+            background-color: rgba(0, 0, 0, 0.2);
+            font-weight: 500;
+            color:#fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        /* Contenedor del stream/placeholder */
+        .camera-stream {
+            position: relative;
+            background-color: #000; 
+            min-height: 200px; /* Altura mínima para asegurar un espacio uniforme */
+        }
+        
+        .camera-stream img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* === REGLAS CRÍTICAS PARA PANTALLA COMPLETA (Optimizadas para Móviles) === */
+        .camera-stream img:fullscreen,
+        .camera-stream img:-webkit-full-screen,
+        .camera-stream img:-moz-full-screen,
+        .camera-stream img:-ms-fullscreen {
+            /* Fuerza a que el elemento ocupe todo el viewport */
+            width: 100vw !important; 
+            height: 100vh !important; 
+            /* Centra y asegura que la imagen se vea completa */
+            object-fit: contain !important; 
+            background-color: #000 !important; 
+            /* Asegura que no haya márgenes/bordes indeseados */
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        .camera-status {
+            font-size: 0.9em;
+            color: var(--primary-color);
+        }
+
+        .container-fluid {
+            padding-top: 20px;
+        }
+
+.card-title{
+    color: #fff;
+}
+
+
+.modal-body{
+    color: #000;
+}

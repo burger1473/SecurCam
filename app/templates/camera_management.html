@@ -1,0 +1,228 @@
+{% extends "base.html" %}
+
+{% block title %}SecurCam - Gestión de Cámaras{% endblock %}
+
+{% block page_header %}
+<div class="row pt-4 pb-4">
+        <div class="col-12">
+            <h1 class="display-6" style="font-weight: 300;">Gestión de <span style="font-weight: 700; color: var(--primary-color);">Cámaras</span></h1>
+            <p class="text-muted">Añade, edita y elimina dispositivos de tu red de vigilancia.</p>
+        </div>
+    </div>
+{% endblock %}
+
+
+{% block content %}
+<div class="row">
+    
+    <div class="col-lg-5 mb-4">
+        <div class="card">
+            <div class="card-header bg-dark text-white">
+                <h5 class="mb-0" id="form-title"><i class="fas fa-plus-circle me-2"></i> Añadir Nueva Cámara</h5>
+            </div>
+            <div class="card-body">
+                <form id="camera-form" action="{{ url_for('add_edit_camera') }}" method="POST">
+                    <input type="hidden" name="camera_id" id="camera_id_input">
+
+                    <div class="mb-3">
+                        <label for="ip" class="form-label">Dirección IP</label>
+                        <input type="text" class="form-control" id="ip" name="ip" placeholder="Ej: 192.168.1.100" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="port" class="form-label">Puerto RTSP (Por defecto: 554)</label>
+                        <input type="number" class="form-control" id="port" name="port" value="554" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="username" class="form-label">Nombre de Usuario</label>
+                        <input type="text" class="form-control" id="username" name="username" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Contraseña</label>
+                        <input type="password" class="form-control" id="password" name="password" required>
+                    </div>
+                    
+                    <hr>
+                    <h6 class="mt-4 mb-3" style="color: var(--primary-color);">Configuración de Funcionalidades</h6>
+                    
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">Nombre de la Cámara</label>
+                        <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Ej: Sala principal" required>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" id="grabacion" name="grabacion">
+                                <label class="form-check-label" for="grabacion">Habilitar Grabación</label>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" id="deteccion_movimiento" name="deteccion_movimiento">
+                                <label class="form-check-label" for="deteccion_movimiento">Detección de Movimiento</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="sensibilidad" class="form-label">Sensibilidad de Detección (%)</label>
+                        <input type="range" class="form-range" min="10" max="100" step="5" id="sensibilidad" name="sensibilidad" value="50">
+                        <p class="text-muted" style="font-size: 0.85rem;">Valor actual: <span id="sensibilidad-value">50</span>%</p>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="tamano_maximo" class="form-label">Tamaño Máximo Grabación (MB)</label>
+                        <input type="number" class="form-control" id="tamano_maximo" name="tamano_maximo" value="1024" min="10" required>
+                        <small class="form-text text-muted">Límite antes de detener/rotar el clip (en Megabytes).</small>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <div class="form-check form-switch">
+                            <input class="form-check-input" type="checkbox" id="disparo" name="disparo">
+                            <label class="form-check-label" for="disparo">Habilitar Alerta/Disparo</label>
+                        </div>
+                    </div>
+
+                    <div class="d-flex justify-content-between pt-3">
+                        <button type="submit" class="btn btn-primary-custom" id="submit-button">
+                            <i class="fas fa-save me-1"></i> Guardar Cámara
+                        </button>
+                        <button type="button" class="btn btn-secondary" onclick="resetForm()">
+                            <i class="fas fa-undo me-1"></i> Cancelar / Nuevo
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-7 mb-4">
+        <div class="card">
+            <div class="card-header bg-dark text-white">
+                <h5 class="mb-0"><i class="fas fa-list me-2"></i> Cámaras Configurados ({{ cameras_data|length }})</h5>
+            </div>
+            <div class="card-body">
+                {% if cameras_data|length > 0 %}
+                    <ul class="list-unstyled">
+                        {% for camera in cameras_data %}
+                        <li class="camera-item d-flex justify-content-between align-items-center p-3 mb-2 rounded"
+                            style="border: 1px solid rgba(255, 255, 255, 0.1);"
+                            data-id="{{ loop.index0 }}"
+                            data-ip="{{ camera.ip }}"
+                            data-port="{{ camera.port }}"
+                            data-username="{{ camera.username }}"
+                            data-password="{{ camera.password }}"
+                            data-nombre="{{ camera.nombre }}"
+                            data-grabacion="{{ camera.grabacion | lower }}"
+                            data-deteccion="{{ camera.deteccion_movimiento | lower }}"
+                            data-sensibilidad="{{ camera.sensibilidad }}"
+                            data-tamano="{{ camera.tamano_maximo }}"
+                            data-disparo="{{ camera.disparo | lower }}">
+                            
+                            <div>
+                                <div class="camera-item-title fw-bold text-white">{{ camera.nombre }} (Cámara {{ loop.index }})</div>
+                                <div class="camera-item-details text-muted small">
+                                    RTSP: {{ camera.ip }}:{{ camera.port }} (User: {{ camera.username }}) | Sensibilidad: {{ camera.sensibilidad }}%
+                                </div>
+                                <div class="camera-item-details mt-2">
+                                    <span class="badge {{ 'text-bg-success' if camera.grabacion else 'text-bg-secondary' }}">Grabación: {{ 'SI' if camera.grabacion else 'NO' }}</span>
+                                    <span class="badge {{ 'text-bg-warning' if camera.deteccion_movimiento else 'text-bg-secondary' }}">Detección: {{ 'SI' if camera.deteccion_movimiento else 'NO' }}</span>
+                                    <span class="badge {{ 'text-bg-danger' if camera.disparo else 'text-bg-secondary' }}">Alerta: {{ 'SI' if camera.disparo else 'NO' }}</span>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex flex-column flex-sm-row align-items-center">
+                                <a href="{{ url_for('camera_zone', camera_id=loop.index0) }}" class="btn btn-sm btn-primary-custom me-sm-2 mb-2 mb-sm-0" title="Configurar Zona de Detección">
+                                    <i class="fas fa-ruler-combined"></i> Zona
+                                </a>
+                                <button class="btn btn-sm btn-info me-sm-2 mb-2 mb-sm-0 edit-btn" onclick="editCamera({{ loop.index0 }})" title="Editar Configuración">
+                                    <i class="fas fa-edit"></i> Editar
+                                </button>
+                                <form method="POST" action="{{ url_for('delete_camera', camera_id=loop.index0) }}" style="display:inline;" onsubmit="return confirm('¿Estás seguro de que quieres eliminar esta cámara? Esto detendrá el feed.');">
+                                    <button type="submit" class="btn btn-sm btn-danger" title="Eliminar Cámara">
+                                        <i class="fas fa-trash-alt"></i> Eliminar
+                                    </button>
+                                </form>
+                            </div>
+                        </li>
+                        {% endfor %}
+                    </ul>
+                {% else %}
+                    <div class="alert alert-info text-center">
+                        <i class="fas fa-info-circle me-2"></i> No hay cámaras configuradas. ¡Usa el formulario para añadir la primera!
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+
+{% block scripts %}
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Escucha el cambio en el input range de Sensibilidad y actualiza el valor visible
+        const sensibilidadInput = document.getElementById('sensibilidad');
+        const sensibilidadValueSpan = document.getElementById('sensibilidad-value');
+        
+        if (sensibilidadInput && sensibilidadValueSpan) {
+            sensibilidadInput.addEventListener('input', function() {
+                sensibilidadValueSpan.textContent = this.value;
+            });
+            // Asegura que el valor inicial se muestra correctamente
+            sensibilidadValueSpan.textContent = sensibilidadInput.value;
+        }
+    });
+
+    function resetForm() {
+        document.getElementById('form-title').innerHTML = '<i class="fas fa-plus-circle me-2"></i> Añadir Nueva Cámara';
+        document.getElementById('camera_id_input').value = '';
+        document.getElementById('submit-button').innerHTML = '<i class="fas fa-save me-1"></i> Guardar Cámara';
+        document.getElementById('camera-form').reset();
+        
+        // Restaurar valores por defecto y UI
+        document.getElementById('port').value = '554'; 
+        document.getElementById('sensibilidad').value = '50';
+        document.getElementById('sensibilidad-value').textContent = '50';
+        document.getElementById('tamano_maximo').value = '1024';
+    }
+
+    function editCamera(id) {
+        // Usa el selector data-id para encontrar el elemento correcto
+        const listItem = document.querySelector(`.camera-item[data-id="${id}"]`);
+        
+        if (listItem) {
+            // --- 1. Campos de Conexión ---
+            document.getElementById('camera_id_input').value = id;
+            document.getElementById('ip').value = listItem.dataset.ip;
+            document.getElementById('port').value = listItem.dataset.port;
+            document.getElementById('username').value = listItem.dataset.username;
+            document.getElementById('password').value = listItem.dataset.password; 
+            
+            // --- 2. Nuevos Campos de Configuración ---
+            document.getElementById('nombre').value = listItem.dataset.nombre;
+            
+            // Checkboxes (los valores 'true'/'false' en data-attributes son strings)
+            document.getElementById('grabacion').checked = (listItem.dataset.grabacion === 'true');
+            document.getElementById('deteccion_movimiento').checked = (listItem.dataset.deteccion === 'true');
+            document.getElementById('disparo').checked = (listItem.dataset.disparo === 'true');
+
+            // Rango y su etiqueta
+            const sensibilidadValue = listItem.dataset.sensibilidad;
+            document.getElementById('sensibilidad').value = sensibilidadValue;
+            document.getElementById('sensibilidad-value').textContent = sensibilidadValue;
+            
+            // Campo numérico
+            document.getElementById('tamano_maximo').value = listItem.dataset.tamano;
+
+            // --- 3. Actualizar la UI del Formulario ---
+            document.getElementById('form-title').innerHTML = `<i class="fas fa-edit me-2"></i> Editando Cámara ${id + 1}: ${listItem.dataset.nombre}`;
+            document.getElementById('submit-button').innerHTML = '<i class="fas fa-save me-1"></i> Actualizar Configuración';
+
+            // Desplazarse suavemente a la parte superior del formulario
+            document.getElementById('camera-form').scrollIntoView({ behavior: 'smooth' });
+        }
+    }
+</script>
+{% endblock %}
