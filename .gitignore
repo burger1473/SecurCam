@@ -1,6 +1,7 @@
 # Ignorar entorno virtual
 venv/
 temp_captures/
+grabaciones/
 
 # Archivos de compilación de Python
 __pycache__/
@@ -19,3 +20,5 @@ __pycache__/
 *.sqlite
 
 *.pt
+
+*.avi

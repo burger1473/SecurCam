@@ -109,7 +109,7 @@ class Camera:
             
         with self.lock:
             # Retorna una copia segura
-            return self.frame.copy()
+            return self.frame
 
     def is_connected(self):
         """Verifica si la cámara sigue conectada (estado del hilo)."""

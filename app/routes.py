@@ -8,6 +8,10 @@ from flask import render_template, redirect, url_for, Response, request, jsonify
 from . import app 
 from modules.camera import Camera
 from modules.motion_detector import check_person_detection 
+from modules.recording import save_frame_recording
+from modules.recording import stop_recording
+from modules.recording import is_recording
+from modules.alarm import Alarm
 import datetime
 import time
 
@@ -23,6 +27,7 @@ cameras = [] # Lista de objetos Camera.
 detection_thread = None # Hilo para la detección continua.
 PROCESSED_FRAMES = {} # {camera_id: frame_jpeg_bytes}
 
+alarm = Alarm() # Instancia global de la alarma
 
 # --- Funciones de Utilidad (load/save) ---
 def load_cameras_from_json():
@@ -107,10 +112,24 @@ def detection_loop(camera_list):
                 camera_info = cameras_data[camera_id]
                 camera_name = camera_info.get('nombre', f'Cámara {camera_id + 1}')
                 motion_enabled = camera_info.get('deteccion_movimiento', False)
+                grabacion_enabled = camera_info.get('grabacion', False)
                 sensibilidad = camera_info.get('sensibilidad', 65)
 
-                if motion_enabled:
+                if motion_enabled and alarm.get_state_alarm():
                     check_person_detection(frame, camera_id, camera_name, sensibilidad)
+
+                if grabacion_enabled:                    
+                    # Si save_frame_recording retorna True, significa que se alcanzó el tamaño máximo
+                    # y el archivo fue detenido (rotado).
+                    if save_frame_recording(camera_id, camera_info, frame):
+                         # Inmediatamente después de la rotación forzada, volvemos a llamar 
+                         # para que inicie la grabación del siguiente archivo del buffer circular.
+                         save_frame_recording(camera_id, camera_info, frame)
+                else:
+                    if is_recording(camera_id, camera_info):
+                        print(f"[{camera_name}] Grabación deshabilitada en la configuración. Deteniendo el archivo activo.")
+                        stop_recording(camera_id)
+                        
                         
                 # 4. Guardar el frame (procesado o no) para el streaming web
                 ret, jpeg = cv2.imencode('.jpg', frame)
@@ -367,3 +386,45 @@ def clear_history():
         flash("Historial de eventos vaciado (las imágenes permanecen en el servidor).", 'success')
         
     return redirect(url_for('detection_history'))
+
+@app.route('/recordings')
+def recordings():
+    """Muestra la interfaz de grabaciones, agrupadas por cámara."""
+    
+    global cameras 
+    recordings_data = []
+    
+    for cam in cameras: 
+        if cam.config.get('grabacion'):
+            recordings_data.append({
+                'camera_name': cam.config['nombre'],
+                'camera_id': cam.id,
+                # Accede a la propiedad de Camera (que llama a get_recording_info en recording.py)
+                'log': cam.recording_log, 
+                'folder_path': cam.camera_folder 
+            })
+            
+    return render_template('recordings.html', recordings=recordings_data, os=os)
+
+@app.route('/recordings/download/<int:camera_id>/<filename>')
+def download_recording(camera_id, filename):
+    """Permite la descarga de un archivo de grabación."""
+    
+    global cameras
+    cam = next((c for c in cameras if c.id == camera_id), None)
+    
+    if not cam:
+        flash("Cámara no encontrada.", 'error')
+        return redirect(url_for('recordings'))
+        
+    camera_folder = cam.camera_folder 
+    
+    try:
+        return send_from_directory(
+            camera_folder, 
+            filename, 
+            as_attachment=True
+        )
+    except FileNotFoundError:
+        flash(f"El archivo {filename} no fue encontrado.", 'error')
+        return redirect(url_for('recordings'))

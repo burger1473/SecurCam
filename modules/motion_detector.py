@@ -7,6 +7,7 @@ import os
 import time 
 from ultralytics import YOLO 
 from datetime import datetime 
+from .alarm import Alarm
 
 # --- CONFIGURACIÓN DE RUTAS Y MODELO ---
 BASE_DIR = os.path.join(os.path.dirname(__file__), '..') 
@@ -202,6 +203,7 @@ def check_person_detection(frame, camera_id, camera_name, sensibility):
                 filepath = os.path.join(CAPTURE_DIR, filename)
                 cv2.imwrite(filepath, frame)
                 log_detection_event(camera_id, camera_name, filename)
+                Alarm().trigger_alarm()
                 
                 return True 
 
