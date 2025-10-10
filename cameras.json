@@ -5,11 +5,11 @@
         "port": 554,
         "username": "Burger",
         "password": "Burgerfabito1",
-        "grabacion": false,
+        "grabacion": true,
         "deteccion_movimiento": true,
         "sensibilidad": 50,
         "tamano_maximo": 1024,
-        "disparo": false
+        "disparo": true
     },
     {
         "nombre": "Patio",
@@ -21,7 +21,7 @@
         "deteccion_movimiento": true,
         "sensibilidad": 50,
         "tamano_maximo": 1024,
-        "disparo": false
+        "disparo": true
     },
     {
         "nombre": "Vereda",
@@ -33,6 +33,6 @@
         "deteccion_movimiento": true,
         "sensibilidad": 50,
         "tamano_maximo": 1024,
-        "disparo": false
+        "disparo": true
     }
 ]

@@ -2,3 +2,6 @@ opencv-python
 flask
 ultralytics
 numpy
+schedule
+flask-login
+werkzeug

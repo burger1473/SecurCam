@@ -1,0 +1,9 @@
+[
+  {
+    "username": "burger",
+    "password": "scrypt:32768:8:1$KZYowlPEN3jYIilc$09e9f1577bfd0d1cf0f3d81bedfe1bc6e2d14af1b22dea7c938f0f14f32faa6bfe6befd6618135948ba1d1324b9fd32ef2568c0204d57de33876a3b81e33109e"
+ },
+ { "username": "anto",
+    "password": "scrypt:32768:8:1$KZYowlPEN3jYIilc$09e9f1577bfd0d1cf0f3d81bedfe1bc6e2d14af1b22dea7c938f0f14f32faa6bfe6befd6618135948ba1d1324b9fd32ef2568c0204d57de33876a3b81e33109e"
+ }
+]

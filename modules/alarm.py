@@ -3,6 +3,8 @@
 import time
 import threading 
 
+estado_central = 0  # 0: desactivada, 1: activada
+
 class Alarm:
     def __init__(self):
         self.state = True   # Estado de la alarma (activada/desactivada)
@@ -22,8 +24,8 @@ class Alarm:
 
     def update_state_with_central(self):
         """Obtiene estado de alarma por get HTTP."""
-
-        internal_state = 0
+        global estado_central
+        internal_state = estado_central
         if internal_state == 0:
             self.state = False
         elif internal_state == 1:
@@ -40,14 +42,17 @@ class Alarm:
         # Aquí se implementaría la lógica real para comunicarse con la central
         pass
     
-    def central_set_state(alarm, state: bool):
+    def central_set_state(self, state):
         """Envia señal de activado/desactivado de alarma a la central."""
+        global estado_central
         if state == True:
             print("Alarm - Enviando señal de ACTIVACIÓN a la central...")
+            estado_central = 1
         else:
             print("Alarm - Enviando señal de DESACTIVACIÓN a la central...")
+            estado_central = 0
     
-    def set_buzzer(state: bool):
+    def set_buzzer(self, state):
         """Activa o desactiva el buzzer local."""
         if state:
             print("Alarm - Buzzer ACTIVADO")
@@ -77,7 +82,7 @@ class Alarm:
 
             time.sleep(0.1) # Pausa breve para el ciclo de reconexión
 
-        self.release()
+        # self.release()
 
     def get_state_alarm(self):
         """Retorna estado de alarma."""
@@ -100,24 +105,24 @@ class Alarm:
         """Envia señal de activado/desactivado de alarma a la central."""
         self.update_state_with_central()
         if state != self.state:
-            central_set_state(alarm, state)
+            self.central_set_state(state)
             time.sleep(1) # tiempo de espera por respuesta
             for i in range(5):
                 self.update_state_with_central()
                 if self.state == state:
                     break
                 else:
-                    self.central_set_state(alarm, state)
+                    self.central_set_state(state)
                 time.sleep(1) # tiempo de espera por respuesta
         self.trigger = False
         self.sending_signal = False
         self.start_time = None
         if state == False:
-            set_buzzer(False)
+            self.set_buzzer(False)
 
     def stop(self):
         """Detiene el hilo de captura."""
         self.is_running = False
         if self.thread and self.thread.is_alive():
             self.thread.join(timeout=2)
-        self.release()
+        # self.release()

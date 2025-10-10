@@ -1,0 +1,145 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container mt-4">
+  <h2>Tareas Programadas</h2>
+  <table class="table table-bordered">
+    <thead>
+      <tr>
+        <th>Día</th>
+        <th>Hora</th>
+        <th>Cámara</th>
+        <th>Parámetro</th>
+        <th>Valor</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody id="tareas-list">
+      <!-- Las tareas se llenan por JS -->
+    </tbody>
+  </table>
+
+  <h4>Agregar Nueva Tarea</h4>
+  <form id="form-tarea" class="row g-3">
+    <div class="col-md-2">
+      <label for="dia" class="form-label">Día</label>
+      <select id="dia" class="form-select" required>
+        <option value="everyday">Todos los días</option>
+        <option value="monday">Lunes</option>
+        <option value="tuesday">Martes</option>
+        <option value="wednesday">Miércoles</option>
+        <option value="thursday">Jueves</option>
+        <option value="friday">Viernes</option>
+        <option value="saturday">Sábado</option>
+        <option value="sunday">Domingo</option>
+      </select>
+    </div>
+    <div class="col-md-2">
+      <label for="hora" class="form-label">Hora</label>
+      <input type="time" id="hora" class="form-control" required>
+    </div>
+    <div class="col-md-2">
+      <label for="camara_id" class="form-label">Cámara</label>
+      <select id="camara_id" class="form-select" required></select>
+    </div>
+    <div class="col-md-2">
+      <label for="parametro" class="form-label">Parámetro</label>
+      <select id="parametro" class="form-select" required></select>
+    </div>
+    <div class="col-md-2">
+      <label for="valor" class="form-label">Valor</label>
+      <select id="valor" class="form-select" required></select>
+    </div>
+    <div class="col-md-2 align-self-end">
+      <button type="submit" class="btn btn-primary">Agregar</button>
+    </div>
+  </form>
+</div>
+
+<script>
+let parametrosDisponibles = {};
+
+function cargarOpciones() {
+  fetch('/opciones-tareas')
+    .then(r => r.json())
+    .then(data => {
+      // Cámaras
+      let camSel = document.getElementById('camara_id');
+      camSel.innerHTML = '';
+      data.camaras.forEach(cam => {
+        camSel.innerHTML += `<option value="${cam.id}">${cam.nombre}</option>`;
+      });
+      // Parámetros
+      let paramSel = document.getElementById('parametro');
+      paramSel.innerHTML = '';
+      parametrosDisponibles = data.parametros;
+      Object.keys(data.parametros).forEach(param => {
+        paramSel.innerHTML += `<option value="${param}">${param}</option>`;
+      });
+      cargarValores();
+    });
+}
+
+function cargarValores() {
+  let param = document.getElementById('parametro').value;
+  let valSel = document.getElementById('valor');
+  valSel.innerHTML = '';
+  if (parametrosDisponibles[param]) {
+    parametrosDisponibles[param].forEach(v => {
+      valSel.innerHTML += `<option value="${v}">${v}</option>`;
+    });
+  }
+}
+
+document.getElementById('parametro').addEventListener('change', cargarValores);
+
+function cargarTareas() {
+  fetch('/tareas')
+    .then(r => r.json())
+    .then(tareas => {
+      let html = '';
+      tareas.forEach((t, idx) => {
+        html += `<tr>
+          <td>${t.dia === "everyday" ? "Todos los días" : t.dia}</td>
+          <td>${t.hora}</td>
+          <td>${t.camara_id}</td>
+          <td>${t.parametro}</td>
+          <td>${t.valor}</td>
+          <td>
+            <button class="btn btn-danger btn-sm" onclick="eliminarTarea(${idx})">Eliminar</button>
+          </td>
+        </tr>`;
+      });
+      document.getElementById('tareas-list').innerHTML = html;
+    });
+}
+
+function eliminarTarea(idx) {
+  fetch('/tareas/' + idx, { method: 'DELETE' })
+    .then(() => cargarTareas());
+}
+
+document.getElementById('form-tarea').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const tarea = {
+    dia: document.getElementById('dia').value,
+    hora: document.getElementById('hora').value,
+    camara_id: document.getElementById('camara_id').value,
+    parametro: document.getElementById('parametro').value,
+    valor: document.getElementById('valor').value
+  };
+  fetch('/tareas', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(tarea)
+  }).then(() => {
+    this.reset();
+    cargarTareas();
+  });
+});
+
+window.onload = function() {
+  cargarOpciones();
+  cargarTareas();
+};
+</script>
+{% endblock %}

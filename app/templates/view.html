@@ -108,6 +108,7 @@
                             id="camera-stream-{{ index }}"
                             src="{{ url_for('camera_feed', camera_id=index) }}" 
                             alt="Cámara {{ index + 1 }}" 
+                            style="max-width:100%;height:auto;object-fit:contain;"
                             onerror="this.onerror=null; this.src='{{ url_for('static', filename='images/placeholder_offline.png') }}';"
                             tabindex="0">
                     {% else %}
@@ -213,6 +214,19 @@
         });
     });
 
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('img[id^="camera-stream-"]').forEach(img => {
+        img.addEventListener('error', function() {
+            // Reintenta la conexión después de 3 segundos si falla
+            setTimeout(() => {
+                this.src = this.src.split('?')[0] + '?t=' + new Date().getTime();
+            }, 3000);
+        });
+    });
+});
 </script>
 
 {% endblock %}

@@ -5,17 +5,27 @@ import cv2
 import os 
 import threading 
 from flask import render_template, redirect, url_for, Response, request, jsonify, flash, send_from_directory
-from . import app 
+from . import app
+from flask_login import login_user, logout_user, login_required, current_user
 from modules.camera import Camera
 from modules.motion_detector import check_person_detection 
 from modules.recording import save_frame_recording
 from modules.recording import stop_recording
 from modules.recording import is_recording
 from modules.alarm import Alarm
+from modules.scheduler import iniciar_scheduler_en_thread
+from modules.scheduler import cargar_tareas
+from modules.scheduler import eliminar_tarea
+from modules.scheduler import agregar_tarea
+from modules.scheduler import cargar_camaras_y_parametros, obtener_parametros_permitidos
 import datetime
 import time
+import numpy as np
+from modules.auth import User, validate_login, get_user
+
 
 # --- CONFIGURACIÓN ---
+
 CAMERA_JSON_PATH = os.path.join(os.path.dirname(__file__), '..', 'cameras.json')
 POLYGONS_JSON_PATH = os.path.join(os.path.dirname(__file__), '..', 'polygons.json')
 LOG_FILE_PATH = os.path.join(os.path.dirname(__file__), '..', 'detection_log.json')
@@ -28,6 +38,26 @@ detection_thread = None # Hilo para la detección continua.
 PROCESSED_FRAMES = {} # {camera_id: frame_jpeg_bytes}
 
 alarm = Alarm() # Instancia global de la alarma
+iniciar_scheduler_en_thread()
+
+# Variables globales para estado de conexión y manipulación
+CAMERA_STATUS = {}  # {camera_id: {"disconnected_since": None, "manipulated_since": None}}
+
+
+def is_frame_manipulated(frame, threshold=0.9):
+    """Devuelve True si una de las mitades del frame está tapada/pintada."""
+    h, w = frame.shape[:2]
+    mitad1 = frame[0:h//2, :]
+    mitad2 = frame[h//2:, :]
+
+    def check_manip(mitad):
+        gray = cv2.cvtColor(mitad, cv2.COLOR_BGR2GRAY)
+        # Considera "oscuro" si el pixel < 30, "claro" si > 225
+        negros = np.mean(gray < 30)
+        blancos = np.mean(gray > 225)
+        return negros > threshold or blancos > threshold
+
+    return check_manip(mitad1) or check_manip(mitad2)
 
 # --- Funciones de Utilidad (load/save) ---
 def load_cameras_from_json():
@@ -93,38 +123,74 @@ def detection_loop(camera_list):
     """
     Bucle infinito que ejecuta la detección en segundo plano para todas las cámaras.
     """
-    global PROCESSED_FRAMES
+    global PROCESSED_FRAMES, CAMERA_STATUS
     
     while True:
         try:
             cameras_data = load_cameras_from_json()
+            now = time.time()
             
             for camera_id, camera in enumerate(camera_list):
                 
                 # get_frame() es NO BLOQUEANTE y retorna None si está offline o no hay frame.
                 frame = camera.get_frame() 
-                
-                if frame is None or camera_id >= len(cameras_data):
-                    # Si no hay frame (offline), limpiamos el frame cacheado y continuamos.
-                    PROCESSED_FRAMES.pop(camera_id, None)
-                    continue
-                        
+
+
                 camera_info = cameras_data[camera_id]
                 camera_name = camera_info.get('nombre', f'Cámara {camera_id + 1}')
                 motion_enabled = camera_info.get('deteccion_movimiento', False)
                 grabacion_enabled = camera_info.get('grabacion', False)
                 sensibilidad = camera_info.get('sensibilidad', 65)
+                disparo = camera_info.get('disparo', False)
+                status = CAMERA_STATUS.setdefault(camera_id, {"disconnected_since": None, "manipulated_since": None, "alarm_trigger": None})
+
+                # --- Detección de desconexión ---
+                if frame is None and cameras[camera_id].is_firstconnected() == True:
+                    if status["disconnected_since"] is None:
+                        status["disconnected_since"] = now
+                    elif now - status["disconnected_since"] > 30:
+                        if disparo:
+                            if status["alarm_trigger"] == None:
+                                # alarm.trigger("Desconexión de cámara", camera_id)
+                                status["alarm_trigger"] = True
+                                print(f"[ALERTA] Cámara {camera_id} desconectada >30s")
+                                Alarm().trigger_alarm()
+                else:
+                    status["disconnected_since"] = None
+
+                # --- Detección de manipulación ---
+                if frame is not None and is_frame_manipulated(frame) and  cameras[camera_id].is_firstconnected() == True:
+                    if status["manipulated_since"] is None:
+                        status["manipulated_since"] = now
+                    elif now - status["manipulated_since"] > 10:
+                        if disparo:
+                            if status["alarm_trigger"] == None:
+                                status["alarm_trigger"] = True
+                                # alarm.trigger("Manipulación de video", camera_id)
+                                print(f"[ALERTA] Manipulación detectada en cámara {camera_id} >10s")
+                                Alarm().trigger_alarm()
+                else:
+                    status["manipulated_since"] = None
+
+                # if frame is None or camera_id >= len(cameras_data):
+                #     # Si no hay frame (offline), limpiamos el frame cacheado y continuamos.
+                #     PROCESSED_FRAMES.pop(camera_id, None)
+                #     continue
+                        
 
                 if motion_enabled and alarm.get_state_alarm():
                     check_person_detection(frame, camera_id, camera_name, sensibilidad)
 
                 if grabacion_enabled:                    
+                    ## Convierte a BGR si el frame es de 1 canal
+                    if frame is not None and (len(frame.shape) == 2 or frame.shape[2] == 1):
+                        frame = cv2.cvtColor(frame, cv2.COLOR_GRAY2BGR)
                     # Si save_frame_recording retorna True, significa que se alcanzó el tamaño máximo
                     # y el archivo fue detenido (rotado).
                     if save_frame_recording(camera_id, camera_info, frame):
-                         # Inmediatamente después de la rotación forzada, volvemos a llamar 
-                         # para que inicie la grabación del siguiente archivo del buffer circular.
-                         save_frame_recording(camera_id, camera_info, frame)
+                        # Inmediatamente después de la rotación forzada, volvemos a llamar 
+                        # para que inicie la grabación del siguiente archivo del buffer circular.
+                        save_frame_recording(camera_id, camera_info, frame)
                 else:
                     if is_recording(camera_id, camera_info):
                         print(f"[{camera_name}] Grabación deshabilitada en la configuración. Deteniendo el archivo activo.")
@@ -132,9 +198,19 @@ def detection_loop(camera_list):
                         
                         
                 # 4. Guardar el frame (procesado o no) para el streaming web
-                ret, jpeg = cv2.imencode('.jpg', frame)
-                if ret:
-                    PROCESSED_FRAMES[camera_id] = jpeg.tobytes()
+                # ret, jpeg = cv2.imencode('.jpg', frame)
+                # if ret:
+                #     PROCESSED_FRAMES[camera_id] = jpeg.tobytes()
+
+                if frame is not None:
+                    if len(frame.shape) == 2 or frame.shape[2] == 1:
+                        # Convertir de escala de grises a BGR
+                        frame = cv2.cvtColor(frame, cv2.COLOR_GRAY2BGR)
+                    ret, jpeg = cv2.imencode('.jpg', frame)
+                    if ret:
+                        PROCESSED_FRAMES[camera_id] = jpeg.tobytes()
+                else:
+                    PROCESSED_FRAMES.pop(camera_id, None)
 
             time.sleep(0.01)
             
@@ -190,26 +266,84 @@ def gen(camera_id):
             yield (b'--frame\r\n'
                    b'Content-Type: image/jpeg\r\n\r\n' + jpeg_bytes + b'\r\n')
         
-        time.sleep(0.05) 
+        time.sleep(0.1) 
+
+
+def aplicar_cambio_parametro(camara_id, parametro, valor):
+    try:
+        with open(CAMERA_JSON_PATH, "r") as f:
+            camaras = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        print("No se pudo cargar cameras.json")
+        return False
+
+    camara_id = int(camara_id)
+    if not (0 <= camara_id < len(camaras)):
+        print("ID de cámara inválido")
+        return False
+
+    # Convertir valor a tipo correcto
+    if parametro in ["grabacion", "deteccion_movimiento"]:
+        valor = True if str(valor).lower() == "true" else False
+    elif parametro == "sensibilidad":
+        valor = int(valor)
+
+    camaras[camara_id][parametro] = valor
+
+    with open(CAMERA_JSON_PATH, "w") as f:
+        json.dump(camaras, f, indent=4)
+
+    # 2. Actualizar variable global cameras en routes.py
+    try:
+        from app.routes import cameras, initialize_cameras
+        cameras[camara_id].config[parametro] = valor
+        # Si el parámetro afecta el funcionamiento inmediato, puedes recargar la cámara:
+        # cameras = initialize_cameras()
+    except Exception as e:
+        print(f"No se pudo actualizar la variable global cameras: {e}")
+
+    print(f"Parámetro '{parametro}' de la cámara {camara_id} actualizado a {valor}")
+    return True
+
+def get_grabaciones_size():
+    grabaciones_dir = os.path.join(os.path.dirname(__file__), '..', 'grabaciones')
+    total_size = 0
+    for dirpath, dirnames, filenames in os.walk(grabaciones_dir):
+        for f in filenames:
+            fp = os.path.join(dirpath, f)
+            if os.path.isfile(fp):
+                total_size += os.path.getsize(fp)
+    # Formatea a GB, MB, etc.
+    for unit in ['B', 'KB', 'MB', 'GB', 'TB']:
+        if total_size < 1024:
+            return f"{total_size:.2f} {unit}"
+        total_size /= 1024
+    return f"{total_size:.2f} PB"
 
 @app.route('/')
+@login_required
 def index():
     current_time = get_current_datetime()
     
     # Corregido: Calculamos la cuenta para el template
     total_camera_count = len(cameras) 
-
-    return render_template('index.html', 
-                           current_time=current_time, 
+    espacio_grabaciones = get_grabaciones_size()
+    alarma_activada= alarm.get_state_alarm()
+    return render_template('index.html',
+                           current_time=current_time,
                            cameras=cameras,
-                           camera_count=total_camera_count)
+                           camera_count=total_camera_count,
+                           alarma_activada=alarma_activada,
+                           espacio_grabaciones=espacio_grabaciones)
 
 
 @app.route('/view')
+@login_required
 def camera_view():
     return render_template('view.html', cameras=enumerate(cameras))
 
 @app.route('/camera_feed/<int:camera_id>')
+@login_required
 def camera_feed(camera_id):
     if 0 <= camera_id < len(cameras):
         # Restricción de acceso 1: Si no hay conexión (is_connected = False)
@@ -223,12 +357,14 @@ def camera_feed(camera_id):
 # --- RUTAS DE GESTIÓN DE CÁMARAS ---
 
 @app.route('/camera-management')
+@login_required
 def camera_management():
     cameras_data = load_cameras_from_json()
     return render_template('camera_management.html', cameras_data=cameras_data)
 
 
 @app.route('/add-edit-camera', methods=['POST'])
+@login_required
 def add_edit_camera():
     
     camera_id = request.form.get('camera_id') 
@@ -273,8 +409,8 @@ def add_edit_camera():
 
     return redirect(url_for('camera_management'))
 
-
 @app.route('/delete-camera/<int:camera_id>', methods=['POST'])
+@login_required
 def delete_camera(camera_id):
     cameras_data = load_cameras_from_json()
     
@@ -290,6 +426,7 @@ def delete_camera(camera_id):
 # --- RUTAS DE ZONA DE DETECCIÓN ---
 
 @app.route('/camera-zone/<int:camera_id>')
+@login_required
 def camera_zone(camera_id):
     cameras_data = load_cameras_from_json()
     if camera_id >= len(cameras_data):
@@ -313,6 +450,7 @@ def camera_zone(camera_id):
 
 
 @app.route('/save-zone/<int:camera_id>', methods=['POST'])
+@login_required
 def save_zone(camera_id):
     try:
         data = request.get_json()
@@ -331,17 +469,20 @@ def save_zone(camera_id):
         return jsonify({'success': False, 'message': f'Error interno: {str(e)}'}), 500
 
 @app.route('/detection-history')
+@login_required
 def detection_history():
     """Muestra la tabla de eventos de detección."""
     event_log = load_event_log()
     return render_template('detection_history.html', events=event_log)
 
 @app.route('/temp_captures/<filename>')
+@login_required
 def serve_capture(filename):
     """Sirve las imágenes de detección guardadas."""
     return send_from_directory(CAPTURE_DIR, filename)
 
 @app.route('/delete-event/<int:index>', methods=['POST'])
+@login_required
 def delete_event(index):
     """Elimina un evento del log por índice y su imagen si se solicita."""
     log = load_event_log()
@@ -362,6 +503,7 @@ def delete_event(index):
 
 
 @app.route('/clear-history', methods=['POST'])
+@login_required
 def clear_history():
     """Elimina todos los eventos del log, con opción de eliminar las imágenes."""
     log = load_event_log()
@@ -387,7 +529,43 @@ def clear_history():
         
     return redirect(url_for('detection_history'))
 
+@app.route('/programar')
+@login_required
+def tareas():
+    return render_template('tareas.html')
+
+@app.route('/opciones-tareas')
+@login_required
+def opciones_tareas():
+    camaras = cargar_camaras_y_parametros()
+    parametros = obtener_parametros_permitidos()
+    # Solo enviamos id y nombre de cada cámara
+    camaras_simple = [{"id": c["id"], "nombre": c["nombre"]} for c in camaras]
+    return jsonify({
+        "camaras": camaras_simple,
+        "parametros": parametros
+    })
+    
+@app.route("/tareas", methods=["GET"])
+@login_required
+def listar_tareas():
+    return jsonify(cargar_tareas())
+
+@app.route("/tareas", methods=["POST"])
+@login_required
+def agregar_tarea_route():
+    tarea = request.json
+    agregar_tarea(tarea)  # Esta sí es la función importada del scheduler
+    return jsonify({"ok": True})
+
+@app.route("/tareas/<int:idx>", methods=["DELETE"])
+@login_required
+def eliminar_tarea_route(idx):
+    eliminar_tarea(idx)
+    return jsonify({"ok": True})
+
 @app.route('/recordings')
+@login_required
 def recordings():
     """Muestra la interfaz de grabaciones, agrupadas por cámara."""
     
@@ -407,6 +585,7 @@ def recordings():
     return render_template('recordings.html', recordings=recordings_data, os=os)
 
 @app.route('/recordings/download/<int:camera_id>/<filename>')
+@login_required
 def download_recording(camera_id, filename):
     """Permite la descarga de un archivo de grabación."""
     
@@ -428,3 +607,65 @@ def download_recording(camera_id, filename):
     except FileNotFoundError:
         flash(f"El archivo {filename} no fue encontrado.", 'error')
         return redirect(url_for('recordings'))
+
+@app.route('/toggle-alarm', methods=['POST'])
+@login_required
+def toggle_alarm():
+    state = request.form.get('state')
+    if state == 'on':
+        alarm.set_alarm(True)
+        flash("Alarma ACTIVADA.", "success")
+    else:
+        alarm.set_alarm(False)
+        flash("Alarma DESACTIVADA.", "success")
+    return redirect(url_for('index'))
+
+@app.route('/reset-alarm', methods=['POST'])
+@login_required
+def reset_alarm_camera():
+    alarm.reset_alarm()
+    flash(f"Reset de alarma de central", "success")
+    return redirect(url_for('index'))
+
+@app.route('/reset-system', methods=['POST'])
+@login_required
+def reset_system():
+    global cameras, detection_thread, alarm
+
+    # 1. Detener cámaras y hilos de detección
+    for cam in cameras:
+        cam.stop()
+    if detection_thread and detection_thread.is_alive():
+        # No hay método estándar para detener un thread en Python,
+        # pero puedes dejar que termine solo si usas un flag de control.
+        pass
+
+    # 2. Detener alarma si tiene método stop
+    if hasattr(alarm, "stop"):
+        alarm.stop()
+
+    # 3. Volver a crear la instancia de alarma y reiniciar cámaras
+    alarm = Alarm()
+    cameras = initialize_cameras()
+    flash(f"Reset de systema realizado con exito", "success")
+    return redirect(url_for('index'))
+
+@app.route('/login', methods=['GET', 'POST'])
+def login():
+    if request.method == 'POST':
+        username = request.form['username']
+        password = request.form['password']
+        user = validate_login(username, password)
+        if user:
+            login_user(user)
+            return redirect(url_for('index'))
+        else:
+            flash('Usuario o contraseña incorrectos', 'error')
+    return render_template('login.html')
+
+@app.route('/logout')
+@login_required
+def logout():
+    logout_user()
+    flash('Sesión cerrada.', 'success')
+    return redirect(url_for('login'))

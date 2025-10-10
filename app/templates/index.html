@@ -163,6 +163,15 @@
                          <i class="fas fa-circle me-2"></i> Inactivo / Sin Cámaras
                     </span>
                     {% endif %}
+                    {% if alarma_activada %}
+                        <span class="status-badge status-online">
+                            <i class="fas fa-bell me-2"></i> Alarma ACTIVADA
+                        </span>
+                    {% else %}
+                        <span class="status-badge status-offline">
+                            <i class="fas fa-bell-slash me-2"></i> Alarma DESACTIVADA
+                        </span>
+                    {% endif %}
                     <p class="metric-label mt-3">Última actualización: <span id="current-time-small">{{ current_time }}</span></p>
                 </div>
             </div>
@@ -181,7 +190,7 @@
         <div class="col-lg-4 d-none d-lg-block">
             <div class="card metric-card">
                 <div class="card-body">
-                    <p class="metric-value">4.2 GB</p>
+                    <p class="metric-value">{{ espacio_grabaciones }}</p>
                     <p class="metric-label">Espacio en Grabaciones</p>
                     <small class="text-muted">Cámaras activas: {{ connected_cameras|length }}</small>
                 </div>
@@ -191,18 +200,29 @@
     
     <hr style="border-top: 1px solid rgba(255, 255, 255, 0.1);">
 
+    {# ...otras secciones... #}
+
+
     <div class="row mt-4">
         <h2 class="h4 mb-3" style="font-weight: 500;">Acciones Rápidas</h2>
 
         <div class="col-md-4 mb-4">
             <div class="card text-center">
                 <div class="card-body">
-                    <i class="fas fa-video fa-3x mb-3" style="color: var(--primary-color);"></i>
-                    <h5 class="card-title">Ver Cámaras en Vivo</h5>
-                    <p class="card-text text-muted">Accede al *feed* de todas las cámaras en tiempo real.</p>
-                    <a href="{{ url_for('camera_view') }}" class="btn btn-modern btn-primary-custom">
-                        <i class="fas fa-arrow-right"></i> Ir a Cámaras
-                    </a>
+                    <i class="fas fa-unlock-alt fa-3x mb-3" style="color: var(--primary-color);"></i>
+                    <h5 class="card-title">Cambiar estado de Central</h5>
+                    <p class="card-text text-muted">Modifica el estado de activo/desactivo de la central.</p>
+                    <form method="post" action="{{ url_for('toggle_alarm') }}">
+                        {% if alarma_activada %}
+                            <button type="submit" name="state" value="off" class="btn btn-danger btn-modern">
+                                <i class="fas fa-bell-slash"></i> Desactivar Alarma
+                            </button>
+                        {% else %}
+                            <button type="submit" name="state" value="on" class="btn btn-success btn-modern">
+                                <i class="fas fa-bell"></i> Activar Alarma
+                            </button>
+                        {% endif %}
+                    </form>
                 </div>
             </div>
         </div>
@@ -210,13 +230,14 @@
         <div class="col-md-4 mb-4">
             <div class="card text-center">
                 <div class="card-body">
-                    <i class="fas fa-film fa-3x mb-3" style="color: #20c997;"></i>
-                    <h5 class="card-title">Historial de Grabaciones</h5>
-                    <p class="card-text text-muted">Revisa, filtra y descarga los clips guardados.</p>
-                    {# Asumiendo que /recordings usa la función 'recordings' #}
-                    <a href="#" class="btn btn-modern btn-success-custom"> 
-                        <i class="fas fa-search"></i> Revisar Historial
-                    </a>
+                    <i class="fas fa-sync-alt fa-3x mb-3" style="color: #ffc107;"></i>
+                    <h5 class="card-title">Reiniciar Alarma</h5>
+                    <p class="card-text text-muted">Reiniciar alarma antes de que llegue señal a central.</p>
+                    <form method="post" action="{{ url_for('reset_alarm_camera') }}">
+                        <button type="submit" class="btn btn-warning btn-modern">
+                            <i class="fas fa-sync-alt"></i> Reset Alarma
+                        </button>
+                    </form>
                 </div>
             </div>
         </div>
@@ -224,12 +245,14 @@
         <div class="col-md-4 mb-4">
             <div class="card text-center">
                 <div class="card-body">
-                    <i class="fas fa-plus-circle fa-3x mb-3" style="color: #0dcaf0;"></i>
-                    <h5 class="card-title">Gestionar Cámaras</h5>
-                    <p class="card-text text-muted">Agrega, edita o elimina dispositivos de vigilancia.</p>
-                    <a href="{{ url_for('camera_management') }}" class="btn btn-modern btn-info-custom">
-                        <i class="fas fa-wrench"></i> Configurar
-                    </a>
+                    <i class="fas fa-power-off fa-3x mb-3" style="color: #0dcaf0;"></i>
+                    <h5 class="card-title">Reiniciar Sistema</h5>
+                    <p class="card-text text-muted">Reiniciar sistema general.</p>
+                    <form method="post" action="{{ url_for('reset_system') }}">
+                        <button type="submit" class="btn btn-info-custom btn-modern">
+                            Reset system
+                        </button>
+                    </form>
                 </div>
             </div>
         </div>

@@ -85,7 +85,11 @@ def start_recording(camera_id, config, frame):
     
     file_name = f"cam_{camera_id}_{index:02d}.avi"
     file_path = os.path.join(camera_folder, file_name)
-    
+
+    if frame is None:
+        # print(f"[{config['nombre']}] No se puede iniciar grabación: frame es None")
+        return False
+    print(f"[{config['nombre']}] Iniciando nueva grabación.")
     height, width, _ = frame.shape
     frame_size = (width, height) 
 
@@ -154,9 +158,12 @@ def save_frame_recording(camera_id, config, frame):
     # Si la grabación no está activa, iniciarla (solo se hace una vez al inicio del evento)
     if not is_recording:
         # Si no hay movimiento o grabación continua habilitada, no deberíamos llegar aquí
-        print(f"[{config['nombre']}] Iniciando nueva grabación.")
+        
         return start_recording(camera_id, config, frame) # Retorna True si inicia
     
+    if frame is not None and (len(frame.shape) == 2 or frame.shape[2] == 1):
+        frame = cv2.cvtColor(frame, cv2.COLOR_GRAY2BGR)
+        
     state = RECORDING_STATES[camera_id]
     state['writer'].write(frame)
     state['frame_count'] += 1

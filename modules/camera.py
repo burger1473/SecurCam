@@ -12,7 +12,6 @@ class Camera:
         self.username = cam_info['username']
         self.password = cam_info['password']
         self.nombre = cam_info.get('nombre', 'Cámara sin nombre')
-        
         self.stream = None
         self.max_retries = 0  # Ya no se usa un límite fijo, se reintenta indefinidamente
         self.retry_interval = 5  # Intervalo en segundos entre reintentos
@@ -21,6 +20,7 @@ class Camera:
         self.thread = None
         self.is_running = False # Controla la vida del hilo de captura
         self.is_connected_flag = False # Estado actual de la conexión
+        self.is_firstconnected_flag = False # Estado de la primera conexión
         self.frame = None
         self.lock = threading.Lock() # Para acceso seguro al frame
 
@@ -28,7 +28,7 @@ class Camera:
         """Construye la URL RTSP."""
         username = quote(self.username.strip())
         password = quote(self.password.strip())
-        return f"rtsp://{username}:{password}@{self.ip.strip()}:{str(self.port).strip()}/stream"
+        return f"rtsp://{username}:{password}@{self.ip.strip()}:{str(self.port).strip()}/stream3"
 
     def connect(self):
         """
@@ -51,6 +51,7 @@ class Camera:
 
             if stream.isOpened():
                 print(f"Conexión exitosa a la cámara {self.nombre} ({self.ip}).")
+                self.is_firstconnected_flag = True
                 return stream
             else:
                 raise IOError("No se pudo abrir el stream de video.")
@@ -114,6 +115,10 @@ class Camera:
     def is_connected(self):
         """Verifica si la cámara sigue conectada (estado del hilo)."""
         return self.is_connected_flag
+
+    def is_firstconnected(self):
+        """Verifica si la cámara sigue conectada (estado del hilo)."""
+        return self.is_firstconnected_flag
         
     def get_name(self):
         """Devuelve nombre camara."""

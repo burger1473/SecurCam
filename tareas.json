@@ -1,0 +1,16 @@
+[
+  {
+    "dia": "everyday",
+    "hora": "10:48",
+    "camara_id": "0",
+    "parametro": "deteccion_movimiento",
+    "valor": "false"
+  },
+  {
+    "dia": "everyday",
+    "hora": "11:00",
+    "camara_id": "0",
+    "parametro": "deteccion_movimiento",
+    "valor": "true"
+  }
+]
