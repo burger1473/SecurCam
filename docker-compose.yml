@@ -9,8 +9,6 @@ services:
       - "5000:5000"  # Ajusta el puerto si tu aplicación usa otro
     volumes:
       - .:/app
-      - grabaciones:/grabaciones
-      - temp_captures:/temp_captures
     environment:
       - PYTHONUNBUFFERED=1  # Para que los logs no se buffericen
     command: python3 run.py  # Asegúrate que el comando sea correcto para tu app

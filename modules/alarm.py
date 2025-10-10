@@ -4,7 +4,7 @@ import time
 import threading 
 from .notification import send_notification_to_user
 
-estado_central = 0  # 0: desactivada, 1: activada
+estado_central = 1  # 0: desactivada, 1: activada
 
 class Alarm:
     def __init__(self):
