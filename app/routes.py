@@ -43,7 +43,6 @@ iniciar_scheduler_en_thread()
 # Variables globales para estado de conexión y manipulación
 CAMERA_STATUS = {}  # {camera_id: {"disconnected_since": None, "manipulated_since": None}}
 
-
 def is_frame_manipulated(frame, threshold=0.9):
     """Devuelve True si una de las mitades del frame está tapada/pintada."""
     h, w = frame.shape[:2]
@@ -154,7 +153,7 @@ def detection_loop(camera_list):
                                 # alarm.trigger("Desconexión de cámara", camera_id)
                                 status["alarm_trigger"] = True
                                 print(f"[ALERTA] Cámara {camera_id} desconectada >30s")
-                                Alarm().trigger_alarm()
+                                Alarm().trigger_alarm("Cámara {camera_id} desconectada")
                 else:
                     status["disconnected_since"] = None
 
@@ -168,7 +167,8 @@ def detection_loop(camera_list):
                                 status["alarm_trigger"] = True
                                 # alarm.trigger("Manipulación de video", camera_id)
                                 print(f"[ALERTA] Manipulación detectada en cámara {camera_id} >10s")
-                                Alarm().trigger_alarm()
+                                
+                                Alarm().trigger_alarm("Manipulación detectada en cámara {camera_id}")
                 else:
                     status["manipulated_since"] = None
 
@@ -649,6 +649,62 @@ def reset_system():
     cameras = initialize_cameras()
     flash(f"Reset de systema realizado con exito", "success")
     return redirect(url_for('index'))
+
+@app.route('/firebase-messaging-sw.js')
+def service_worker():
+    from flask import send_from_directory
+    return send_from_directory(
+        os.path.join(app.root_path, '..'),  # un nivel arriba de /app/
+        'firebase-messaging-sw.js',
+        mimetype='application/javascript'
+    )
+
+@app.route('/subscribe', methods=['POST'])
+@login_required
+def subscribe():
+    data = request.get_json()
+    token = data.get('token')
+    username = current_user.id
+    if not token or not username:
+        return jsonify({'success': False, 'error': 'No token or username provided'}), 400
+
+    tokens_file = 'fcm_tokens.json'
+    try:
+        with open(tokens_file, 'r') as f:
+            tokens = json.load(f)
+    except Exception:
+        tokens = []
+
+    # tokens será una lista de dicts: [{ "username": ..., "token": ... }]
+    if not any(t['token'] == token for t in tokens):
+        tokens.append({'username': username, 'token': token})
+        with open(tokens_file, 'w') as f:
+            json.dump(tokens, f)
+
+    return jsonify({'success': True})
+
+@app.route('/unsubscribe', methods=['POST'])
+@login_required
+def unsubscribe():
+    data = request.get_json()
+    token = data.get('token')
+    username = current_user.id
+    if not token or not username:
+        return jsonify({'success': False, 'error': 'No token or username provided'}), 400
+
+    tokens_file = 'fcm_tokens.json'
+    try:
+        with open(tokens_file, 'r') as f:
+            tokens = json.load(f)
+    except Exception:
+        tokens = []
+
+    # Elimina el token para ese usuario
+    tokens = [t for t in tokens if not (t['token'] == token and t['username'] == username)]
+    with open(tokens_file, 'w') as f:
+        json.dump(tokens, f)
+
+    return jsonify({'success': True})
 
 @app.route('/login', methods=['GET', 'POST'])
 def login():

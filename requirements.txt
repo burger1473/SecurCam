@@ -5,3 +5,4 @@ numpy
 schedule
 flask-login
 werkzeug
+firebase_admin

@@ -2,6 +2,7 @@
 
 import time
 import threading 
+from .notification import send_notification_to_user
 
 estado_central = 0  # 0: desactivada, 1: activada
 
@@ -88,8 +89,11 @@ class Alarm:
         """Retorna estado de alarma."""
         return self.state
 
-    def trigger_alarm(self):
+    def trigger_alarm(self, menssage):
         """Dispara alarma."""
+        if self.state:
+            send_notification_to_user("burger", "Alerta SecurCam", menssage)
+        # send_notification_to_user("anto", "Alerta SecurCam", menssage)
         self.trigger = True
 
     def reset_alarm(self):

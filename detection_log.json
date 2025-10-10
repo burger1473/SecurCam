@@ -1,1 +1,26 @@
-[]
+[
+    {
+        "timestamp": "2025-10-10 16:30:39",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20251010_163039.jpg",
+        "capture_path": "/temp_captures/cam_2_20251010_163039.jpg"
+    },
+    {
+        "timestamp": "2025-10-10 16:30:26",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20251010_163026.jpg",
+        "capture_path": "/temp_captures/cam_2_20251010_163026.jpg"
+    },
+    {
+        "timestamp": "2025-10-10 16:30:23",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20251010_163023.jpg",
+        "capture_path": "/temp_captures/cam_2_20251010_163023.jpg"
+    }
+]

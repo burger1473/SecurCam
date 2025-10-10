@@ -203,7 +203,7 @@ def check_person_detection(frame, camera_id, camera_name, sensibility):
                 filepath = os.path.join(CAPTURE_DIR, filename)
                 cv2.imwrite(filepath, frame)
                 log_detection_event(camera_id, camera_name, filename)
-                Alarm().trigger_alarm()
+                Alarm().trigger_alarm("Movimiento detectado en la cámara {camera_id+1}")
                 
                 return True 
 
