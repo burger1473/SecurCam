@@ -1,26 +1,4314 @@
 [
     {
-        "timestamp": "2025-10-10 16:30:39",
-        "camera_id": 1,
-        "camera_name": "Patio",
+        "timestamp": "2026-05-24 06:20:48",
+        "camera_id": 0,
+        "camera_name": "Puerta",
         "event_type": "Persona Detectada",
-        "capture_file": "cam_2_20251010_163039.jpg",
-        "capture_path": "/temp_captures/cam_2_20251010_163039.jpg"
+        "capture_file": "cam_1_20260524_062048.jpg",
+        "capture_path": "/temp_captures/cam_1_20260524_062048.jpg"
     },
     {
-        "timestamp": "2025-10-10 16:30:26",
-        "camera_id": 1,
-        "camera_name": "Patio",
+        "timestamp": "2026-05-24 06:20:39",
+        "camera_id": 0,
+        "camera_name": "Puerta",
         "event_type": "Persona Detectada",
-        "capture_file": "cam_2_20251010_163026.jpg",
-        "capture_path": "/temp_captures/cam_2_20251010_163026.jpg"
+        "capture_file": "cam_1_20260524_062038.jpg",
+        "capture_path": "/temp_captures/cam_1_20260524_062038.jpg"
     },
     {
-        "timestamp": "2025-10-10 16:30:23",
+        "timestamp": "2026-05-24 06:20:02",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260524_062002.jpg",
+        "capture_path": "/temp_captures/cam_1_20260524_062002.jpg"
+    },
+    {
+        "timestamp": "2026-05-24 06:19:40",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260524_061940.jpg",
+        "capture_path": "/temp_captures/cam_1_20260524_061940.jpg"
+    },
+    {
+        "timestamp": "2026-05-24 06:19:14",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260524_061914.jpg",
+        "capture_path": "/temp_captures/cam_1_20260524_061914.jpg"
+    },
+    {
+        "timestamp": "2026-05-24 06:19:07",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260524_061906.jpg",
+        "capture_path": "/temp_captures/cam_1_20260524_061906.jpg"
+    },
+    {
+        "timestamp": "2026-05-24 06:17:47",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260524_061747.jpg",
+        "capture_path": "/temp_captures/cam_1_20260524_061747.jpg"
+    },
+    {
+        "timestamp": "2026-05-24 06:16:49",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260524_061649.jpg",
+        "capture_path": "/temp_captures/cam_1_20260524_061649.jpg"
+    },
+    {
+        "timestamp": "2026-05-24 06:15:54",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260524_061554.jpg",
+        "capture_path": "/temp_captures/cam_1_20260524_061554.jpg"
+    },
+    {
+        "timestamp": "2026-05-24 06:15:47",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260524_061547.jpg",
+        "capture_path": "/temp_captures/cam_1_20260524_061547.jpg"
+    },
+    {
+        "timestamp": "2026-05-23 17:24:17",
         "camera_id": 1,
         "camera_name": "Patio",
         "event_type": "Persona Detectada",
-        "capture_file": "cam_2_20251010_163023.jpg",
-        "capture_path": "/temp_captures/cam_2_20251010_163023.jpg"
+        "capture_file": "cam_2_20260523_172416.jpg",
+        "capture_path": "/temp_captures/cam_2_20260523_172416.jpg"
+    },
+    {
+        "timestamp": "2026-05-23 17:24:08",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260523_172408.jpg",
+        "capture_path": "/temp_captures/cam_2_20260523_172408.jpg"
+    },
+    {
+        "timestamp": "2026-05-23 17:23:38",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260523_172337.jpg",
+        "capture_path": "/temp_captures/cam_2_20260523_172337.jpg"
+    },
+    {
+        "timestamp": "2026-05-23 17:23:35",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260523_172335.jpg",
+        "capture_path": "/temp_captures/cam_2_20260523_172335.jpg"
+    },
+    {
+        "timestamp": "2026-05-23 17:20:29",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260523_172028.jpg",
+        "capture_path": "/temp_captures/cam_2_20260523_172028.jpg"
+    },
+    {
+        "timestamp": "2026-05-23 16:29:36",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260523_162935.jpg",
+        "capture_path": "/temp_captures/cam_2_20260523_162935.jpg"
+    },
+    {
+        "timestamp": "2026-05-23 16:28:51",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260523_162851.jpg",
+        "capture_path": "/temp_captures/cam_2_20260523_162851.jpg"
+    },
+    {
+        "timestamp": "2026-05-23 16:28:18",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260523_162817.jpg",
+        "capture_path": "/temp_captures/cam_2_20260523_162817.jpg"
+    },
+    {
+        "timestamp": "2026-05-23 16:24:29",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260523_162429.jpg",
+        "capture_path": "/temp_captures/cam_2_20260523_162429.jpg"
+    },
+    {
+        "timestamp": "2026-05-23 16:23:50",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260523_162350.jpg",
+        "capture_path": "/temp_captures/cam_2_20260523_162350.jpg"
+    },
+    {
+        "timestamp": "2026-05-23 16:23:38",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260523_162337.jpg",
+        "capture_path": "/temp_captures/cam_2_20260523_162337.jpg"
+    },
+    {
+        "timestamp": "2026-05-23 16:14:10",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260523_161409.jpg",
+        "capture_path": "/temp_captures/cam_2_20260523_161409.jpg"
+    },
+    {
+        "timestamp": "2026-05-11 18:34:03",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260511_183403.jpg",
+        "capture_path": "/temp_captures/cam_2_20260511_183403.jpg"
+    },
+    {
+        "timestamp": "2026-05-11 18:33:55",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260511_183353.jpg",
+        "capture_path": "/temp_captures/cam_2_20260511_183353.jpg"
+    },
+    {
+        "timestamp": "2026-05-11 18:32:04",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260511_183203.jpg",
+        "capture_path": "/temp_captures/cam_2_20260511_183203.jpg"
+    },
+    {
+        "timestamp": "2026-05-11 18:31:18",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260511_183118.jpg",
+        "capture_path": "/temp_captures/cam_2_20260511_183118.jpg"
+    },
+    {
+        "timestamp": "2026-05-11 18:29:03",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260511_182902.jpg",
+        "capture_path": "/temp_captures/cam_2_20260511_182902.jpg"
+    },
+    {
+        "timestamp": "2026-05-11 18:28:55",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260511_182854.jpg",
+        "capture_path": "/temp_captures/cam_2_20260511_182854.jpg"
+    },
+    {
+        "timestamp": "2026-05-11 18:28:30",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260511_182829.jpg",
+        "capture_path": "/temp_captures/cam_2_20260511_182829.jpg"
+    },
+    {
+        "timestamp": "2026-05-08 20:19:27",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260508_201926.jpg",
+        "capture_path": "/temp_captures/cam_2_20260508_201926.jpg"
+    },
+    {
+        "timestamp": "2026-05-08 20:18:22",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260508_201821.jpg",
+        "capture_path": "/temp_captures/cam_2_20260508_201821.jpg"
+    },
+    {
+        "timestamp": "2026-05-08 20:06:23",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260508_200623.jpg",
+        "capture_path": "/temp_captures/cam_2_20260508_200623.jpg"
+    },
+    {
+        "timestamp": "2026-05-08 20:05:52",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260508_200552.jpg",
+        "capture_path": "/temp_captures/cam_2_20260508_200552.jpg"
+    },
+    {
+        "timestamp": "2026-05-08 20:05:35",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260508_200535.jpg",
+        "capture_path": "/temp_captures/cam_2_20260508_200535.jpg"
+    },
+    {
+        "timestamp": "2026-05-07 19:42:41",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260507_194241.jpg",
+        "capture_path": "/temp_captures/cam_2_20260507_194241.jpg"
+    },
+    {
+        "timestamp": "2026-05-07 13:14:14",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260507_131413.jpg",
+        "capture_path": "/temp_captures/cam_2_20260507_131413.jpg"
+    },
+    {
+        "timestamp": "2026-05-07 13:14:13",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260507_131412.jpg",
+        "capture_path": "/temp_captures/cam_2_20260507_131412.jpg"
+    },
+    {
+        "timestamp": "2026-05-06 20:10:32",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260506_201031.jpg",
+        "capture_path": "/temp_captures/cam_2_20260506_201031.jpg"
+    },
+    {
+        "timestamp": "2026-05-06 20:10:21",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260506_201020.jpg",
+        "capture_path": "/temp_captures/cam_2_20260506_201020.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:17:20",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201720.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201720.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:16:34",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201633.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201633.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:16:22",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201621.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201621.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:16:03",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201603.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201603.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:15:51",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201551.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201551.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:15:33",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201532.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201532.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:15:23",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201522.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201522.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:14:59",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201458.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201458.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:14:51",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201450.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201450.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:14:26",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201425.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201425.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:14:20",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201420.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201420.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:13:54",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201353.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201353.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:13:51",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201351.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201351.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:13:24",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201323.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201323.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:12:53",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201253.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201253.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:12:52",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201251.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201251.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:12:25",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201224.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201224.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:12:20",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201219.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201219.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:11:55",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201155.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201155.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:11:50",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201149.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201149.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:11:25",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201125.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201125.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:11:17",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201116.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201116.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:10:57",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201056.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201056.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:10:44",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201043.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201043.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:10:27",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201026.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201026.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:10:11",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_201010.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_201010.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:09:58",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_200957.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_200957.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:09:39",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_200938.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_200938.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:09:30",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_200929.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_200929.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:09:06",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_200905.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_200905.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:08:58",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_200858.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_200858.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:08:02",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_200802.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_200802.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:07:35",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_200734.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_200734.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:07:32",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_200731.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_200731.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:07:09",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_200708.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_200708.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:07:03",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_200703.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_200703.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:06:39",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_200638.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_200638.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:06:32",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_200631.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_200631.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:06:10",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_200609.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_200609.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:05:30",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_200530.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_200530.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 20:04:57",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_200456.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_200456.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 19:10:23",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_191022.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_191022.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 18:39:16",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_183916.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_183916.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 18:38:44",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_183844.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_183844.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 18:38:18",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_183818.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_183818.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 18:37:49",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_183748.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_183748.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 18:36:41",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_183641.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_183641.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 18:36:39",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_183639.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_183639.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 17:52:18",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_175218.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_175218.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 17:51:38",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_175138.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_175138.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 17:17:51",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_171750.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_171750.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 17:17:17",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_171717.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_171717.jpg"
+    },
+    {
+        "timestamp": "2026-05-05 17:17:13",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260505_171713.jpg",
+        "capture_path": "/temp_captures/cam_2_20260505_171713.jpg"
+    },
+    {
+        "timestamp": "2026-05-03 20:19:15",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260503_201915.jpg",
+        "capture_path": "/temp_captures/cam_2_20260503_201915.jpg"
+    },
+    {
+        "timestamp": "2026-05-02 20:17:14",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260502_201713.jpg",
+        "capture_path": "/temp_captures/cam_2_20260502_201713.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:23:55",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_202354.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_202354.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:21:16",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_202116.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_202116.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:21:08",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_202107.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_202107.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:20:05",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_202005.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_202005.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:19:58",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201958.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201958.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:19:23",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201922.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201922.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:18:48",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201848.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201848.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:18:22",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201821.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201821.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:17:50",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201750.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201750.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:17:50",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201749.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201749.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:17:06",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201705.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201705.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:15:39",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201539.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201539.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:13:57",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201357.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201357.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:13:43",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201343.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201343.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:12:36",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201235.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201235.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:12:22",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201221.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201221.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:11:51",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201150.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201150.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:11:36",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201136.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201136.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:11:24",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201123.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201123.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:11:05",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201104.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201104.jpg"
+    },
+    {
+        "timestamp": "2026-05-01 20:10:54",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260501_201053.jpg",
+        "capture_path": "/temp_captures/cam_2_20260501_201053.jpg"
+    },
+    {
+        "timestamp": "2026-04-29 20:21:30",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260429_202130.jpg",
+        "capture_path": "/temp_captures/cam_2_20260429_202130.jpg"
+    },
+    {
+        "timestamp": "2026-04-29 20:16:12",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260429_201611.jpg",
+        "capture_path": "/temp_captures/cam_2_20260429_201611.jpg"
+    },
+    {
+        "timestamp": "2026-04-29 20:15:40",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260429_201539.jpg",
+        "capture_path": "/temp_captures/cam_2_20260429_201539.jpg"
+    },
+    {
+        "timestamp": "2026-04-29 20:15:09",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260429_201508.jpg",
+        "capture_path": "/temp_captures/cam_2_20260429_201508.jpg"
+    },
+    {
+        "timestamp": "2026-04-29 20:14:57",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260429_201456.jpg",
+        "capture_path": "/temp_captures/cam_2_20260429_201456.jpg"
+    },
+    {
+        "timestamp": "2026-04-29 20:14:41",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260429_201441.jpg",
+        "capture_path": "/temp_captures/cam_2_20260429_201441.jpg"
+    },
+    {
+        "timestamp": "2026-04-29 20:14:12",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260429_201412.jpg",
+        "capture_path": "/temp_captures/cam_2_20260429_201412.jpg"
+    },
+    {
+        "timestamp": "2026-04-29 20:14:10",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260429_201409.jpg",
+        "capture_path": "/temp_captures/cam_2_20260429_201409.jpg"
+    },
+    {
+        "timestamp": "2026-04-29 20:13:44",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260429_201344.jpg",
+        "capture_path": "/temp_captures/cam_2_20260429_201344.jpg"
+    },
+    {
+        "timestamp": "2026-04-29 20:13:38",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260429_201338.jpg",
+        "capture_path": "/temp_captures/cam_2_20260429_201338.jpg"
+    },
+    {
+        "timestamp": "2026-04-29 20:13:16",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260429_201315.jpg",
+        "capture_path": "/temp_captures/cam_2_20260429_201315.jpg"
+    },
+    {
+        "timestamp": "2026-04-29 20:12:46",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260429_201245.jpg",
+        "capture_path": "/temp_captures/cam_2_20260429_201245.jpg"
+    },
+    {
+        "timestamp": "2026-04-29 20:12:33",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260429_201232.jpg",
+        "capture_path": "/temp_captures/cam_2_20260429_201232.jpg"
+    },
+    {
+        "timestamp": "2026-04-29 20:12:15",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260429_201215.jpg",
+        "capture_path": "/temp_captures/cam_2_20260429_201215.jpg"
+    },
+    {
+        "timestamp": "2026-04-29 20:11:44",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260429_201143.jpg",
+        "capture_path": "/temp_captures/cam_2_20260429_201143.jpg"
+    },
+    {
+        "timestamp": "2026-04-28 17:07:26",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260428_170726.jpg",
+        "capture_path": "/temp_captures/cam_2_20260428_170726.jpg"
+    },
+    {
+        "timestamp": "2026-04-27 14:50:28",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260427_145028.jpg",
+        "capture_path": "/temp_captures/cam_2_20260427_145028.jpg"
+    },
+    {
+        "timestamp": "2026-04-27 14:49:57",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260427_144957.jpg",
+        "capture_path": "/temp_captures/cam_2_20260427_144957.jpg"
+    },
+    {
+        "timestamp": "2026-04-27 14:49:56",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260427_144956.jpg",
+        "capture_path": "/temp_captures/cam_2_20260427_144956.jpg"
+    },
+    {
+        "timestamp": "2026-04-27 14:49:24",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260427_144924.jpg",
+        "capture_path": "/temp_captures/cam_2_20260427_144924.jpg"
+    },
+    {
+        "timestamp": "2026-04-27 14:49:24",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260427_144923.jpg",
+        "capture_path": "/temp_captures/cam_2_20260427_144923.jpg"
+    },
+    {
+        "timestamp": "2026-04-27 14:48:57",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260427_144857.jpg",
+        "capture_path": "/temp_captures/cam_2_20260427_144857.jpg"
+    },
+    {
+        "timestamp": "2026-04-27 14:48:48",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260427_144848.jpg",
+        "capture_path": "/temp_captures/cam_2_20260427_144848.jpg"
+    },
+    {
+        "timestamp": "2026-04-27 14:48:26",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260427_144825.jpg",
+        "capture_path": "/temp_captures/cam_2_20260427_144825.jpg"
+    },
+    {
+        "timestamp": "2026-04-27 14:48:16",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260427_144815.jpg",
+        "capture_path": "/temp_captures/cam_2_20260427_144815.jpg"
+    },
+    {
+        "timestamp": "2026-04-27 14:47:55",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260427_144754.jpg",
+        "capture_path": "/temp_captures/cam_2_20260427_144754.jpg"
+    },
+    {
+        "timestamp": "2026-04-27 14:47:43",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260427_144742.jpg",
+        "capture_path": "/temp_captures/cam_2_20260427_144742.jpg"
+    },
+    {
+        "timestamp": "2026-04-27 14:47:25",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260427_144724.jpg",
+        "capture_path": "/temp_captures/cam_2_20260427_144724.jpg"
+    },
+    {
+        "timestamp": "2026-04-27 14:47:11",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260427_144711.jpg",
+        "capture_path": "/temp_captures/cam_2_20260427_144711.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 16:37:44",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_163743.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_163743.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 16:33:57",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_163357.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_163357.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 15:05:43",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_150543.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_150543.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 15:05:00",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_150459.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_150459.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 15:03:02",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_150302.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_150302.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 15:02:53",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_150252.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_150252.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 15:02:43",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_150242.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_150242.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 15:02:29",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_150229.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_150229.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 15:02:21",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_150220.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_150220.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 14:12:52",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_141251.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_141251.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 14:10:25",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_141025.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_141025.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 14:10:19",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_141019.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_141019.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 14:08:14",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_140813.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_140813.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 14:08:11",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_140810.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_140810.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 14:00:45",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_140045.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_140045.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 13:18:27",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_131826.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_131826.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 13:17:22",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_131721.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_131721.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 13:03:39",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_130338.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_130338.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 12:51:23",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_125123.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_125123.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 12:46:47",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_124646.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_124646.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 12:44:10",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_124410.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_124410.jpg"
+    },
+    {
+        "timestamp": "2026-04-20 12:44:06",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260420_124405.jpg",
+        "capture_path": "/temp_captures/cam_2_20260420_124405.jpg"
+    },
+    {
+        "timestamp": "2026-04-18 20:27:51",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260418_202750.jpg",
+        "capture_path": "/temp_captures/cam_2_20260418_202750.jpg"
+    },
+    {
+        "timestamp": "2026-04-18 20:27:32",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260418_202731.jpg",
+        "capture_path": "/temp_captures/cam_2_20260418_202731.jpg"
+    },
+    {
+        "timestamp": "2026-04-18 20:26:15",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260418_202614.jpg",
+        "capture_path": "/temp_captures/cam_2_20260418_202614.jpg"
+    },
+    {
+        "timestamp": "2026-04-18 20:26:04",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260418_202603.jpg",
+        "capture_path": "/temp_captures/cam_2_20260418_202603.jpg"
+    },
+    {
+        "timestamp": "2026-04-18 20:25:35",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260418_202534.jpg",
+        "capture_path": "/temp_captures/cam_2_20260418_202534.jpg"
+    },
+    {
+        "timestamp": "2026-04-18 20:25:12",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260418_202511.jpg",
+        "capture_path": "/temp_captures/cam_2_20260418_202511.jpg"
+    },
+    {
+        "timestamp": "2026-04-18 20:25:01",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260418_202500.jpg",
+        "capture_path": "/temp_captures/cam_2_20260418_202500.jpg"
+    },
+    {
+        "timestamp": "2026-04-18 00:29:23",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260418_002922.jpg",
+        "capture_path": "/temp_captures/cam_1_20260418_002922.jpg"
+    },
+    {
+        "timestamp": "2026-04-18 00:29:13",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260418_002913.jpg",
+        "capture_path": "/temp_captures/cam_1_20260418_002913.jpg"
+    },
+    {
+        "timestamp": "2026-04-17 20:48:08",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260417_204807.jpg",
+        "capture_path": "/temp_captures/cam_2_20260417_204807.jpg"
+    },
+    {
+        "timestamp": "2026-04-17 19:26:07",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260417_192606.jpg",
+        "capture_path": "/temp_captures/cam_2_20260417_192606.jpg"
+    },
+    {
+        "timestamp": "2026-04-17 12:07:24",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260417_120723.jpg",
+        "capture_path": "/temp_captures/cam_2_20260417_120723.jpg"
+    },
+    {
+        "timestamp": "2026-04-17 04:01:17",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260417_040117.jpg",
+        "capture_path": "/temp_captures/cam_1_20260417_040117.jpg"
+    },
+    {
+        "timestamp": "2026-04-04 03:23:07",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260404_032306.jpg",
+        "capture_path": "/temp_captures/cam_1_20260404_032306.jpg"
+    },
+    {
+        "timestamp": "2026-04-02 23:09:59",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260402_230959.jpg",
+        "capture_path": "/temp_captures/cam_2_20260402_230959.jpg"
+    },
+    {
+        "timestamp": "2026-04-02 22:54:50",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260402_225449.jpg",
+        "capture_path": "/temp_captures/cam_2_20260402_225449.jpg"
+    },
+    {
+        "timestamp": "2026-04-02 22:53:50",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260402_225349.jpg",
+        "capture_path": "/temp_captures/cam_2_20260402_225349.jpg"
+    },
+    {
+        "timestamp": "2026-04-02 22:53:41",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260402_225341.jpg",
+        "capture_path": "/temp_captures/cam_2_20260402_225341.jpg"
+    },
+    {
+        "timestamp": "2026-04-02 22:53:22",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260402_225322.jpg",
+        "capture_path": "/temp_captures/cam_2_20260402_225322.jpg"
+    },
+    {
+        "timestamp": "2026-04-02 22:52:08",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260402_225208.jpg",
+        "capture_path": "/temp_captures/cam_2_20260402_225208.jpg"
+    },
+    {
+        "timestamp": "2026-04-02 13:23:51",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260402_132350.jpg",
+        "capture_path": "/temp_captures/cam_2_20260402_132350.jpg"
+    },
+    {
+        "timestamp": "2026-04-02 13:23:48",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260402_132348.jpg",
+        "capture_path": "/temp_captures/cam_2_20260402_132348.jpg"
+    },
+    {
+        "timestamp": "2026-04-02 13:23:14",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260402_132313.jpg",
+        "capture_path": "/temp_captures/cam_2_20260402_132313.jpg"
+    },
+    {
+        "timestamp": "2026-04-01 21:45:17",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260401_214516.jpg",
+        "capture_path": "/temp_captures/cam_2_20260401_214516.jpg"
+    },
+    {
+        "timestamp": "2026-04-01 21:44:45",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260401_214444.jpg",
+        "capture_path": "/temp_captures/cam_2_20260401_214444.jpg"
+    },
+    {
+        "timestamp": "2026-03-31 18:03:50",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260331_180349.jpg",
+        "capture_path": "/temp_captures/cam_2_20260331_180349.jpg"
+    },
+    {
+        "timestamp": "2026-03-31 18:03:06",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260331_180304.jpg",
+        "capture_path": "/temp_captures/cam_2_20260331_180304.jpg"
+    },
+    {
+        "timestamp": "2026-03-31 18:02:18",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260331_180216.jpg",
+        "capture_path": "/temp_captures/cam_2_20260331_180216.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 20:19:15",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260330_201914.jpg",
+        "capture_path": "/temp_captures/cam_2_20260330_201914.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 20:18:19",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260330_201818.jpg",
+        "capture_path": "/temp_captures/cam_2_20260330_201818.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:59:34",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_015933.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_015933.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:58:58",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_015857.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_015857.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:58:51",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_015851.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_015851.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:57:48",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_015747.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_015747.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:57:35",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_015734.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_015734.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:45:53",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_014552.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_014552.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:43:23",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_014322.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_014322.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:42:34",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_014233.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_014233.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:41:36",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_014135.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_014135.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:39:06",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_013905.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_013905.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:32:25",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_013225.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_013225.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:30:52",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_013052.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_013052.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:21:01",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_012059.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_012059.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:20:32",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_012031.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_012031.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:18:40",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_011838.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_011838.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:17:43",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_011742.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_011742.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:16:33",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_011633.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_011633.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:16:10",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_011609.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_011609.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:06:38",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_010638.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_010638.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:05:04",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_010503.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_010503.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:01:29",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_010128.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_010128.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 01:00:00",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_005959.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_005959.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 00:48:26",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_004826.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_004826.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 00:46:57",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_004656.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_004656.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 00:46:24",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_004624.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_004624.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 00:43:51",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_004351.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_004351.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 00:38:43",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_003842.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_003842.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 00:35:56",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_003556.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_003556.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 00:33:26",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_003326.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_003326.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 00:29:12",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_002911.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_002911.jpg"
+    },
+    {
+        "timestamp": "2026-03-30 00:22:09",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260330_002209.jpg",
+        "capture_path": "/temp_captures/cam_1_20260330_002209.jpg"
+    },
+    {
+        "timestamp": "2026-03-29 17:07:34",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260329_170732.jpg",
+        "capture_path": "/temp_captures/cam_2_20260329_170732.jpg"
+    },
+    {
+        "timestamp": "2026-03-29 17:06:27",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260329_170626.jpg",
+        "capture_path": "/temp_captures/cam_2_20260329_170626.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:50:28",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_155028.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_155028.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:49:11",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_154910.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_154910.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:48:33",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_154832.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_154832.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:46:58",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_154657.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_154657.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:46:30",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_154629.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_154629.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:43:37",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_154337.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_154337.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:43:17",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_154315.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_154315.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:42:58",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_154258.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_154258.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:42:38",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_154236.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_154236.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:42:19",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_154219.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_154219.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:40:17",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_154016.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_154016.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:40:09",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_154008.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_154008.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:38:51",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_153850.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_153850.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:35:56",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_153555.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_153555.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:35:32",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_153531.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_153531.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:35:20",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_153519.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_153519.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:35:02",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_153501.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_153501.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:33:56",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_153355.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_153355.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:33:26",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_153325.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_153325.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:32:48",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_153248.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_153248.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:32:46",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_153245.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_153245.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:31:14",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_153114.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_153114.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:23:05",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_152305.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_152305.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:23:03",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_152302.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_152302.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:20:34",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_152033.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_152033.jpg"
+    },
+    {
+        "timestamp": "2026-03-28 15:20:24",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260328_152023.jpg",
+        "capture_path": "/temp_captures/cam_2_20260328_152023.jpg"
+    },
+    {
+        "timestamp": "2026-03-27 13:48:14",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260327_134814.jpg",
+        "capture_path": "/temp_captures/cam_2_20260327_134814.jpg"
+    },
+    {
+        "timestamp": "2026-03-26 16:33:56",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260326_163356.jpg",
+        "capture_path": "/temp_captures/cam_2_20260326_163356.jpg"
+    },
+    {
+        "timestamp": "2026-03-21 19:54:12",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260321_195411.jpg",
+        "capture_path": "/temp_captures/cam_2_20260321_195411.jpg"
+    },
+    {
+        "timestamp": "2026-03-21 19:53:47",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260321_195346.jpg",
+        "capture_path": "/temp_captures/cam_2_20260321_195346.jpg"
+    },
+    {
+        "timestamp": "2026-03-21 19:53:45",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260321_195344.jpg",
+        "capture_path": "/temp_captures/cam_2_20260321_195344.jpg"
+    },
+    {
+        "timestamp": "2026-03-21 19:53:12",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260321_195312.jpg",
+        "capture_path": "/temp_captures/cam_2_20260321_195312.jpg"
+    },
+    {
+        "timestamp": "2026-03-21 19:52:47",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260321_195246.jpg",
+        "capture_path": "/temp_captures/cam_2_20260321_195246.jpg"
+    },
+    {
+        "timestamp": "2026-03-21 17:19:40",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260321_171939.jpg",
+        "capture_path": "/temp_captures/cam_2_20260321_171939.jpg"
+    },
+    {
+        "timestamp": "2026-03-20 12:20:17",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260320_122017.jpg",
+        "capture_path": "/temp_captures/cam_2_20260320_122017.jpg"
+    },
+    {
+        "timestamp": "2026-03-18 22:07:28",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260318_220728.jpg",
+        "capture_path": "/temp_captures/cam_2_20260318_220728.jpg"
+    },
+    {
+        "timestamp": "2026-03-18 22:06:26",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260318_220626.jpg",
+        "capture_path": "/temp_captures/cam_2_20260318_220626.jpg"
+    },
+    {
+        "timestamp": "2026-03-18 22:05:18",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260318_220518.jpg",
+        "capture_path": "/temp_captures/cam_2_20260318_220518.jpg"
+    },
+    {
+        "timestamp": "2026-03-18 22:02:30",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260318_220229.jpg",
+        "capture_path": "/temp_captures/cam_2_20260318_220229.jpg"
+    },
+    {
+        "timestamp": "2026-03-18 22:02:14",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260318_220214.jpg",
+        "capture_path": "/temp_captures/cam_2_20260318_220214.jpg"
+    },
+    {
+        "timestamp": "2026-03-18 21:54:23",
+        "camera_id": 2,
+        "camera_name": "Vereda",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_3_20260318_215422.jpg",
+        "capture_path": "/temp_captures/cam_3_20260318_215422.jpg"
+    },
+    {
+        "timestamp": "2026-03-18 21:53:39",
+        "camera_id": 2,
+        "camera_name": "Vereda",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_3_20260318_215338.jpg",
+        "capture_path": "/temp_captures/cam_3_20260318_215338.jpg"
+    },
+    {
+        "timestamp": "2026-03-18 21:43:17",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260318_214316.jpg",
+        "capture_path": "/temp_captures/cam_2_20260318_214316.jpg"
+    },
+    {
+        "timestamp": "2026-03-17 01:26:32",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260317_012632.jpg",
+        "capture_path": "/temp_captures/cam_1_20260317_012632.jpg"
+    },
+    {
+        "timestamp": "2026-03-17 01:26:18",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260317_012618.jpg",
+        "capture_path": "/temp_captures/cam_1_20260317_012618.jpg"
+    },
+    {
+        "timestamp": "2026-03-16 15:02:16",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260316_150216.jpg",
+        "capture_path": "/temp_captures/cam_2_20260316_150216.jpg"
+    },
+    {
+        "timestamp": "2026-03-16 15:01:33",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260316_150133.jpg",
+        "capture_path": "/temp_captures/cam_2_20260316_150133.jpg"
+    },
+    {
+        "timestamp": "2026-03-16 14:52:25",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260316_145223.jpg",
+        "capture_path": "/temp_captures/cam_2_20260316_145223.jpg"
+    },
+    {
+        "timestamp": "2026-03-16 14:51:15",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260316_145115.jpg",
+        "capture_path": "/temp_captures/cam_2_20260316_145115.jpg"
+    },
+    {
+        "timestamp": "2026-03-16 14:51:01",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260316_145059.jpg",
+        "capture_path": "/temp_captures/cam_2_20260316_145059.jpg"
+    },
+    {
+        "timestamp": "2026-03-16 14:50:08",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260316_145007.jpg",
+        "capture_path": "/temp_captures/cam_2_20260316_145007.jpg"
+    },
+    {
+        "timestamp": "2026-03-16 14:50:05",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260316_145004.jpg",
+        "capture_path": "/temp_captures/cam_2_20260316_145004.jpg"
+    },
+    {
+        "timestamp": "2026-03-16 14:49:16",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260316_144915.jpg",
+        "capture_path": "/temp_captures/cam_2_20260316_144915.jpg"
+    },
+    {
+        "timestamp": "2026-03-16 14:49:14",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260316_144913.jpg",
+        "capture_path": "/temp_captures/cam_2_20260316_144913.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:53:24",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_185323.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_185323.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:46:01",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_184600.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_184600.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:44:28",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_184428.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_184428.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:43:28",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_184328.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_184328.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:43:26",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_184325.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_184325.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:43:00",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_184259.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_184259.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:42:57",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_184256.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_184256.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:42:23",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_184223.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_184223.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:42:01",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_184200.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_184200.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:39:50",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_183949.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_183949.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:39:19",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_183918.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_183918.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:38:21",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_183820.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_183820.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:38:05",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_183805.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_183805.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:37:33",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_183732.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_183732.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:29:44",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_182943.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_182943.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:29:14",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_182914.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_182914.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:29:05",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_182905.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_182905.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:22:26",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_182226.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_182226.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 18:21:38",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_182137.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_182137.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 17:34:10",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_173410.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_173410.jpg"
+    },
+    {
+        "timestamp": "2026-03-15 17:30:20",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260315_173019.jpg",
+        "capture_path": "/temp_captures/cam_2_20260315_173019.jpg"
+    },
+    {
+        "timestamp": "2026-03-12 18:08:29",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260312_180829.jpg",
+        "capture_path": "/temp_captures/cam_2_20260312_180829.jpg"
+    },
+    {
+        "timestamp": "2026-03-12 14:27:41",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260312_142740.jpg",
+        "capture_path": "/temp_captures/cam_2_20260312_142740.jpg"
+    },
+    {
+        "timestamp": "2026-03-12 14:26:13",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260312_142613.jpg",
+        "capture_path": "/temp_captures/cam_2_20260312_142613.jpg"
+    },
+    {
+        "timestamp": "2026-03-12 14:26:12",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260312_142611.jpg",
+        "capture_path": "/temp_captures/cam_2_20260312_142611.jpg"
+    },
+    {
+        "timestamp": "2026-03-10 20:27:37",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260310_202737.jpg",
+        "capture_path": "/temp_captures/cam_2_20260310_202737.jpg"
+    },
+    {
+        "timestamp": "2026-03-10 20:27:33",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260310_202733.jpg",
+        "capture_path": "/temp_captures/cam_2_20260310_202733.jpg"
+    },
+    {
+        "timestamp": "2026-03-10 20:27:23",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260310_202722.jpg",
+        "capture_path": "/temp_captures/cam_2_20260310_202722.jpg"
+    },
+    {
+        "timestamp": "2026-03-10 20:23:46",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260310_202346.jpg",
+        "capture_path": "/temp_captures/cam_2_20260310_202346.jpg"
+    },
+    {
+        "timestamp": "2026-03-10 20:22:41",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260310_202241.jpg",
+        "capture_path": "/temp_captures/cam_2_20260310_202241.jpg"
+    },
+    {
+        "timestamp": "2026-03-10 17:09:32",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260310_170932.jpg",
+        "capture_path": "/temp_captures/cam_2_20260310_170932.jpg"
+    },
+    {
+        "timestamp": "2026-03-10 17:08:36",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260310_170836.jpg",
+        "capture_path": "/temp_captures/cam_2_20260310_170836.jpg"
+    },
+    {
+        "timestamp": "2026-03-10 17:08:06",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260310_170805.jpg",
+        "capture_path": "/temp_captures/cam_2_20260310_170805.jpg"
+    },
+    {
+        "timestamp": "2026-03-10 15:00:09",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260310_150009.jpg",
+        "capture_path": "/temp_captures/cam_2_20260310_150009.jpg"
+    },
+    {
+        "timestamp": "2026-03-09 18:21:46",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260309_182145.jpg",
+        "capture_path": "/temp_captures/cam_2_20260309_182145.jpg"
+    },
+    {
+        "timestamp": "2026-03-09 14:35:31",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260309_143530.jpg",
+        "capture_path": "/temp_captures/cam_2_20260309_143530.jpg"
+    },
+    {
+        "timestamp": "2026-03-09 14:35:10",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260309_143509.jpg",
+        "capture_path": "/temp_captures/cam_2_20260309_143509.jpg"
+    },
+    {
+        "timestamp": "2026-03-09 14:34:58",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260309_143458.jpg",
+        "capture_path": "/temp_captures/cam_2_20260309_143458.jpg"
+    },
+    {
+        "timestamp": "2026-03-09 14:33:39",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260309_143338.jpg",
+        "capture_path": "/temp_captures/cam_2_20260309_143338.jpg"
+    },
+    {
+        "timestamp": "2026-03-09 14:32:27",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260309_143226.jpg",
+        "capture_path": "/temp_captures/cam_2_20260309_143226.jpg"
+    },
+    {
+        "timestamp": "2026-03-09 14:32:23",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260309_143223.jpg",
+        "capture_path": "/temp_captures/cam_2_20260309_143223.jpg"
+    },
+    {
+        "timestamp": "2026-03-09 14:31:45",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260309_143145.jpg",
+        "capture_path": "/temp_captures/cam_2_20260309_143145.jpg"
+    },
+    {
+        "timestamp": "2026-03-09 14:31:39",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260309_143138.jpg",
+        "capture_path": "/temp_captures/cam_2_20260309_143138.jpg"
+    },
+    {
+        "timestamp": "2026-03-08 05:23:44",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260308_052343.jpg",
+        "capture_path": "/temp_captures/cam_1_20260308_052343.jpg"
+    },
+    {
+        "timestamp": "2026-03-07 19:47:39",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260307_194738.jpg",
+        "capture_path": "/temp_captures/cam_2_20260307_194738.jpg"
+    },
+    {
+        "timestamp": "2026-03-07 19:47:31",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260307_194730.jpg",
+        "capture_path": "/temp_captures/cam_2_20260307_194730.jpg"
+    },
+    {
+        "timestamp": "2026-03-07 05:48:49",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260307_054848.jpg",
+        "capture_path": "/temp_captures/cam_1_20260307_054848.jpg"
+    },
+    {
+        "timestamp": "2026-03-07 05:48:34",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260307_054833.jpg",
+        "capture_path": "/temp_captures/cam_1_20260307_054833.jpg"
+    },
+    {
+        "timestamp": "2026-03-06 22:40:04",
+        "camera_id": 2,
+        "camera_name": "Vereda",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_3_20260306_224004.jpg",
+        "capture_path": "/temp_captures/cam_3_20260306_224004.jpg"
+    },
+    {
+        "timestamp": "2026-03-06 20:21:32",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260306_202131.jpg",
+        "capture_path": "/temp_captures/cam_2_20260306_202131.jpg"
+    },
+    {
+        "timestamp": "2026-03-06 20:21:00",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260306_202059.jpg",
+        "capture_path": "/temp_captures/cam_2_20260306_202059.jpg"
+    },
+    {
+        "timestamp": "2026-03-06 20:20:39",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260306_202039.jpg",
+        "capture_path": "/temp_captures/cam_2_20260306_202039.jpg"
+    },
+    {
+        "timestamp": "2026-03-06 20:20:10",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260306_202009.jpg",
+        "capture_path": "/temp_captures/cam_2_20260306_202009.jpg"
+    },
+    {
+        "timestamp": "2026-03-05 19:23:49",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260305_192349.jpg",
+        "capture_path": "/temp_captures/cam_2_20260305_192349.jpg"
+    },
+    {
+        "timestamp": "2026-03-05 12:40:25",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260305_124025.jpg",
+        "capture_path": "/temp_captures/cam_2_20260305_124025.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:57:34",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_215733.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_215733.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:57:16",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_215715.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_215715.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:12:06",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_211205.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_211205.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:11:24",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_211124.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_211124.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:11:12",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_211112.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_211112.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:11:07",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_211107.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_211107.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:11:03",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_211103.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_211103.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:10:08",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_211008.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_211008.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:10:05",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_211005.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_211005.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:09:58",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210958.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210958.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:09:51",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210951.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210951.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:09:33",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210933.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210933.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:09:25",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210925.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210925.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:09:21",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210921.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210921.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:09:16",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210916.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210916.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:09:11",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210911.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210911.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:08:59",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210859.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210859.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:08:54",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210854.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210854.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:07:42",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210741.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210741.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:07:05",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210705.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210705.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:02:26",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210226.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210226.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:02:23",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210223.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210223.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:02:20",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210220.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210220.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:02:18",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210218.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210218.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:02:15",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210215.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210215.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:02:07",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210207.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210207.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:02:05",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210205.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210205.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:01:52",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210152.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210152.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:01:50",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210150.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210150.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:01:30",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210130.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210130.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:00:51",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210051.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210051.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:00:46",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210046.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210046.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 21:00:18",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_210018.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_210018.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:59:59",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205958.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205958.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:59:29",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205929.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205929.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:59:23",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205923.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205923.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:59:08",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205908.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205908.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:58:56",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205856.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205856.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:58:45",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205845.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205845.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:58:36",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205835.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205835.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:58:12",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205812.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205812.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:56:15",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205615.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205615.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:56:11",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205611.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205611.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:56:06",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205606.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205606.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:56:03",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205603.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205603.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:55:55",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205555.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205555.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:55:50",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205549.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205549.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:55:32",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205532.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205532.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:55:32",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205531.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205531.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:55:14",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205513.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205513.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:55:10",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205510.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205510.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:54:58",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205457.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205457.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:54:36",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205435.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205435.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:54:25",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205425.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205425.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:54:17",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205417.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205417.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 20:50:27",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_205026.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_205026.jpg"
+    },
+    {
+        "timestamp": "2026-03-04 12:22:02",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260304_122201.jpg",
+        "capture_path": "/temp_captures/cam_2_20260304_122201.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 12:10:58",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260303_121057.jpg",
+        "capture_path": "/temp_captures/cam_2_20260303_121057.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 12:10:06",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260303_121005.jpg",
+        "capture_path": "/temp_captures/cam_2_20260303_121005.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 12:09:41",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260303_120940.jpg",
+        "capture_path": "/temp_captures/cam_2_20260303_120940.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 12:07:41",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260303_120740.jpg",
+        "capture_path": "/temp_captures/cam_2_20260303_120740.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 11:14:47",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260303_111446.jpg",
+        "capture_path": "/temp_captures/cam_2_20260303_111446.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 00:56:32",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260303_005632.jpg",
+        "capture_path": "/temp_captures/cam_1_20260303_005632.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 00:56:06",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260303_005606.jpg",
+        "capture_path": "/temp_captures/cam_1_20260303_005606.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 00:55:52",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260303_005552.jpg",
+        "capture_path": "/temp_captures/cam_1_20260303_005552.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 00:54:58",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260303_005457.jpg",
+        "capture_path": "/temp_captures/cam_1_20260303_005457.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 00:54:33",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260303_005433.jpg",
+        "capture_path": "/temp_captures/cam_1_20260303_005433.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 00:54:13",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260303_005412.jpg",
+        "capture_path": "/temp_captures/cam_1_20260303_005412.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 00:53:54",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260303_005353.jpg",
+        "capture_path": "/temp_captures/cam_1_20260303_005353.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 00:53:24",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260303_005323.jpg",
+        "capture_path": "/temp_captures/cam_1_20260303_005323.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 00:53:11",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260303_005311.jpg",
+        "capture_path": "/temp_captures/cam_1_20260303_005311.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 00:52:38",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260303_005238.jpg",
+        "capture_path": "/temp_captures/cam_1_20260303_005238.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 00:52:29",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260303_005228.jpg",
+        "capture_path": "/temp_captures/cam_1_20260303_005228.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 00:51:55",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260303_005154.jpg",
+        "capture_path": "/temp_captures/cam_1_20260303_005154.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 00:51:51",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260303_005151.jpg",
+        "capture_path": "/temp_captures/cam_1_20260303_005151.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 00:36:38",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260303_003638.jpg",
+        "capture_path": "/temp_captures/cam_2_20260303_003638.jpg"
+    },
+    {
+        "timestamp": "2026-03-03 00:36:04",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260303_003603.jpg",
+        "capture_path": "/temp_captures/cam_2_20260303_003603.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:57:16",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225716.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225716.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:56:49",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225649.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225649.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:56:40",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225639.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225639.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:56:24",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225624.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225624.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:56:21",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225621.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225621.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:56:04",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225604.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225604.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:56:04",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225603.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225603.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:55:46",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225546.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225546.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:55:42",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225542.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225542.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:55:25",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225525.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225525.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:55:20",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225519.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225519.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:54:52",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225452.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225452.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:54:44",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225443.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225443.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:54:09",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225409.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225409.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:53:49",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225348.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225348.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:53:44",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225344.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225344.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:53:28",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225328.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225328.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:53:21",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225320.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225320.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:53:09",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225309.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225309.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:53:00",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225259.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225259.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:52:49",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225249.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225249.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:52:36",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225236.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225236.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:52:30",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225230.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225230.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:52:15",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225214.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225214.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:52:10",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225210.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225210.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:51:50",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225150.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225150.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:51:46",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225146.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225146.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:51:26",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225126.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225126.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:51:00",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225100.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225100.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:50:29",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_225029.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_225029.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:49:48",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224947.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224947.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:48:22",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224821.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224821.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:47:40",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224739.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224739.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:47:33",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224732.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224732.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:46:58",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224657.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224657.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:46:53",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224652.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224652.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:46:16",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224615.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224615.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:45:37",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224536.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224536.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:45:31",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224531.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224531.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:45:00",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224459.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224459.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:44:50",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224450.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224450.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:44:33",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224432.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224432.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:43:54",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224354.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224354.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:43:53",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224353.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224353.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:43:40",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224340.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224340.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:43:37",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224336.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224336.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:43:21",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224321.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224321.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 22:43:15",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_224314.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_224314.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 15:55:17",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_155517.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_155517.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 15:54:59",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_155459.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_155459.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 15:54:15",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_155415.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_155415.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 15:54:14",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_155414.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_155414.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 15:53:37",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_155337.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_155337.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 15:53:34",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_155333.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_155333.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 15:53:12",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_155312.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_155312.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 15:53:01",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_155301.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_155301.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 15:52:45",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260302_155245.jpg",
+        "capture_path": "/temp_captures/cam_2_20260302_155245.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 01:02:22",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260302_010222.jpg",
+        "capture_path": "/temp_captures/cam_1_20260302_010222.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 00:41:23",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260302_004123.jpg",
+        "capture_path": "/temp_captures/cam_1_20260302_004123.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 00:41:16",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260302_004116.jpg",
+        "capture_path": "/temp_captures/cam_1_20260302_004116.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 00:40:51",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260302_004051.jpg",
+        "capture_path": "/temp_captures/cam_1_20260302_004051.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 00:40:29",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260302_004029.jpg",
+        "capture_path": "/temp_captures/cam_1_20260302_004029.jpg"
+    },
+    {
+        "timestamp": "2026-03-02 00:40:27",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260302_004026.jpg",
+        "capture_path": "/temp_captures/cam_1_20260302_004026.jpg"
+    },
+    {
+        "timestamp": "2026-03-01 01:53:15",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260301_015315.jpg",
+        "capture_path": "/temp_captures/cam_1_20260301_015315.jpg"
+    },
+    {
+        "timestamp": "2026-03-01 00:50:25",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260301_005024.jpg",
+        "capture_path": "/temp_captures/cam_1_20260301_005024.jpg"
+    },
+    {
+        "timestamp": "2026-03-01 00:50:21",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260301_005021.jpg",
+        "capture_path": "/temp_captures/cam_1_20260301_005021.jpg"
+    },
+    {
+        "timestamp": "2026-03-01 00:30:12",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260301_003011.jpg",
+        "capture_path": "/temp_captures/cam_1_20260301_003011.jpg"
+    },
+    {
+        "timestamp": "2026-03-01 00:30:09",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260301_003008.jpg",
+        "capture_path": "/temp_captures/cam_1_20260301_003008.jpg"
+    },
+    {
+        "timestamp": "2026-02-28 22:02:18",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260228_220218.jpg",
+        "capture_path": "/temp_captures/cam_2_20260228_220218.jpg"
+    },
+    {
+        "timestamp": "2026-02-28 22:00:23",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260228_220023.jpg",
+        "capture_path": "/temp_captures/cam_2_20260228_220023.jpg"
+    },
+    {
+        "timestamp": "2026-02-28 21:59:56",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260228_215956.jpg",
+        "capture_path": "/temp_captures/cam_2_20260228_215956.jpg"
+    },
+    {
+        "timestamp": "2026-02-26 23:40:54",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260226_234054.jpg",
+        "capture_path": "/temp_captures/cam_2_20260226_234054.jpg"
+    },
+    {
+        "timestamp": "2026-02-26 23:39:45",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260226_233944.jpg",
+        "capture_path": "/temp_captures/cam_2_20260226_233944.jpg"
+    },
+    {
+        "timestamp": "2026-02-26 21:16:44",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260226_211643.jpg",
+        "capture_path": "/temp_captures/cam_2_20260226_211643.jpg"
+    },
+    {
+        "timestamp": "2026-02-25 21:41:37",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260225_214136.jpg",
+        "capture_path": "/temp_captures/cam_2_20260225_214136.jpg"
+    },
+    {
+        "timestamp": "2026-02-25 21:41:12",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260225_214112.jpg",
+        "capture_path": "/temp_captures/cam_2_20260225_214112.jpg"
+    },
+    {
+        "timestamp": "2026-02-25 21:34:48",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260225_213447.jpg",
+        "capture_path": "/temp_captures/cam_2_20260225_213447.jpg"
+    },
+    {
+        "timestamp": "2026-02-24 01:21:53",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260224_012152.jpg",
+        "capture_path": "/temp_captures/cam_1_20260224_012152.jpg"
+    },
+    {
+        "timestamp": "2026-02-23 19:27:45",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260223_192743.jpg",
+        "capture_path": "/temp_captures/cam_2_20260223_192743.jpg"
+    },
+    {
+        "timestamp": "2026-02-23 19:27:29",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260223_192728.jpg",
+        "capture_path": "/temp_captures/cam_2_20260223_192728.jpg"
+    },
+    {
+        "timestamp": "2026-02-23 16:38:34",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260223_163834.jpg",
+        "capture_path": "/temp_captures/cam_2_20260223_163834.jpg"
+    },
+    {
+        "timestamp": "2026-02-23 16:38:29",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260223_163829.jpg",
+        "capture_path": "/temp_captures/cam_2_20260223_163829.jpg"
+    },
+    {
+        "timestamp": "2026-02-21 02:22:24",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260221_022223.jpg",
+        "capture_path": "/temp_captures/cam_1_20260221_022223.jpg"
+    },
+    {
+        "timestamp": "2026-02-11 00:37:21",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260211_003720.jpg",
+        "capture_path": "/temp_captures/cam_2_20260211_003720.jpg"
+    },
+    {
+        "timestamp": "2026-02-10 22:45:05",
+        "camera_id": 2,
+        "camera_name": "Vereda",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_3_20260210_224504.jpg",
+        "capture_path": "/temp_captures/cam_3_20260210_224504.jpg"
+    },
+    {
+        "timestamp": "2026-02-10 22:44:47",
+        "camera_id": 2,
+        "camera_name": "Vereda",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_3_20260210_224446.jpg",
+        "capture_path": "/temp_captures/cam_3_20260210_224446.jpg"
+    },
+    {
+        "timestamp": "2026-02-10 22:44:08",
+        "camera_id": 2,
+        "camera_name": "Vereda",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_3_20260210_224407.jpg",
+        "capture_path": "/temp_captures/cam_3_20260210_224407.jpg"
+    },
+    {
+        "timestamp": "2026-02-10 19:17:47",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260210_191747.jpg",
+        "capture_path": "/temp_captures/cam_2_20260210_191747.jpg"
+    },
+    {
+        "timestamp": "2026-02-10 19:15:06",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260210_191505.jpg",
+        "capture_path": "/temp_captures/cam_2_20260210_191505.jpg"
+    },
+    {
+        "timestamp": "2026-02-10 19:15:04",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260210_191503.jpg",
+        "capture_path": "/temp_captures/cam_2_20260210_191503.jpg"
+    },
+    {
+        "timestamp": "2026-02-10 19:13:47",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260210_191347.jpg",
+        "capture_path": "/temp_captures/cam_2_20260210_191347.jpg"
+    },
+    {
+        "timestamp": "2026-02-10 19:13:39",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260210_191338.jpg",
+        "capture_path": "/temp_captures/cam_2_20260210_191338.jpg"
+    },
+    {
+        "timestamp": "2026-02-10 10:51:28",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260210_105127.jpg",
+        "capture_path": "/temp_captures/cam_2_20260210_105127.jpg"
+    },
+    {
+        "timestamp": "2026-02-10 10:51:21",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260210_105121.jpg",
+        "capture_path": "/temp_captures/cam_2_20260210_105121.jpg"
+    },
+    {
+        "timestamp": "2026-02-08 03:34:36",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260208_033435.jpg",
+        "capture_path": "/temp_captures/cam_2_20260208_033435.jpg"
+    },
+    {
+        "timestamp": "2026-02-08 03:34:15",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260208_033415.jpg",
+        "capture_path": "/temp_captures/cam_2_20260208_033415.jpg"
+    },
+    {
+        "timestamp": "2026-02-08 00:22:05",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260208_002204.jpg",
+        "capture_path": "/temp_captures/cam_1_20260208_002204.jpg"
+    },
+    {
+        "timestamp": "2026-02-08 00:21:52",
+        "camera_id": 0,
+        "camera_name": "Puerta",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_1_20260208_002151.jpg",
+        "capture_path": "/temp_captures/cam_1_20260208_002151.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 21:10:38",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_211038.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_211038.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 21:10:38",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_211037.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_211037.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 21:09:17",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_210917.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_210917.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 21:08:59",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_210857.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_210857.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 17:04:44",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_170444.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_170444.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:50:46",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_165046.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_165046.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:50:21",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_165021.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_165021.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:49:55",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_164954.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_164954.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:36:44",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_163644.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_163644.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:35:37",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_163537.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_163537.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:35:35",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_163535.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_163535.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:35:16",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_163516.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_163516.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:34:54",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_163454.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_163454.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:34:49",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_163449.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_163449.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:34:40",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_163440.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_163440.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:34:36",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_163436.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_163436.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:34:22",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_163422.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_163422.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:34:17",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_163417.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_163417.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:34:00",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_163359.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_163359.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:33:57",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_163357.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_163357.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:33:29",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_163329.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_163329.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:18:30",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_161830.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_161830.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:18:28",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_161828.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_161828.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:17:47",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_161747.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_161747.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 16:17:36",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_161736.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_161736.jpg"
+    },
+    {
+        "timestamp": "2026-02-07 15:32:25",
+        "camera_id": 1,
+        "camera_name": "Patio",
+        "event_type": "Persona Detectada",
+        "capture_file": "cam_2_20260207_153223.jpg",
+        "capture_path": "/temp_captures/cam_2_20260207_153223.jpg"
     }
 ]

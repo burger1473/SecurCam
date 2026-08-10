@@ -145,9 +145,16 @@ def check_person_detection(frame, camera_id, camera_name, sensibility):
     person_found_in_zone_in_this_frame = False 
     best_match_coords = None
     
-    if True: 
+    # OPTIMIZACIÓN CPU: Solo ejecutar YOLO si hay movimiento previo detectado
+    if motion_detected_20_percent: 
         
-        results = YOLO_MODEL(frame, verbose=False)
+        # Redimensionar fotograma a 320x320 para acelerar la inferencia en CPUs de bajos recursos
+        input_yolo_size = (320, 320)
+        resized_frame = cv2.resize(frame, input_yolo_size)
+        scale_x = frame_width / input_yolo_size[0]
+        scale_y = frame_height / input_yolo_size[1]
+
+        results = YOLO_MODEL(resized_frame, verbose=False)
 
         for r in results:
             for box in r.boxes:
@@ -156,7 +163,13 @@ def check_person_detection(frame, camera_id, camera_name, sensibility):
                 
                 if class_id == PERSON_CLASS_ID and confidence > YOLO_CONFIDENCE_THRESHOLD: 
                     
-                    x1, y1, x2, y2 = box.xyxy[0].cpu().numpy().astype(int)
+                    rx1, ry1, rx2, ry2 = box.xyxy[0].cpu().numpy().astype(int)
+                    # Escalar coordenadas de vuelta al tamaño original
+                    x1 = int(rx1 * scale_x)
+                    y1 = int(ry1 * scale_y)
+                    x2 = int(rx2 * scale_x)
+                    y2 = int(ry2 * scale_y)
+
                     center_x = (x1 + x2) // 2
                     center_y = y2 
 

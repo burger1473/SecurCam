@@ -118,11 +118,13 @@ def delete_capture_file(filename):
 
 # --- HILO DE DETECCIÓN CONTINUA ---
 
+FRAME_COUNTERS = {} # {camera_id: counter}
+
 def detection_loop(camera_list):
     """
     Bucle infinito que ejecuta la detección en segundo plano para todas las cámaras.
     """
-    global PROCESSED_FRAMES, CAMERA_STATUS
+    global PROCESSED_FRAMES, CAMERA_STATUS, FRAME_COUNTERS
     
     while True:
         try:
@@ -134,7 +136,6 @@ def detection_loop(camera_list):
                 # get_frame() es NO BLOQUEANTE y retorna None si está offline o no hay frame.
                 frame = camera.get_frame() 
 
-
                 camera_info = cameras_data[camera_id]
                 camera_name = camera_info.get('nombre', f'Cámara {camera_id + 1}')
                 motion_enabled = camera_info.get('deteccion_movimiento', False)
@@ -143,6 +144,8 @@ def detection_loop(camera_list):
                 disparo = camera_info.get('disparo', False)
                 status = CAMERA_STATUS.setdefault(camera_id, {"disconnected_since": None, "manipulated_since": None, "alarm_trigger": None})
 
+                FRAME_COUNTERS[camera_id] = FRAME_COUNTERS.get(camera_id, 0) + 1
+
                 # --- Detección de desconexión ---
                 if frame is None and cameras[camera_id].is_firstconnected() == True:
                     if status["disconnected_since"] is None:
@@ -150,7 +153,6 @@ def detection_loop(camera_list):
                     elif now - status["disconnected_since"] > 30:
                         if disparo:
                             if status["alarm_trigger"] == None:
-                                # alarm.trigger("Desconexión de cámara", camera_id)
                                 status["alarm_trigger"] = True
                                 print(f"[ALERTA] Cámara {camera_id} desconectada >30s")
                                 Alarm().trigger_alarm("Cámara {camera_id} desconectada")
@@ -158,28 +160,22 @@ def detection_loop(camera_list):
                     status["disconnected_since"] = None
 
                 # --- Detección de manipulación ---
-                if frame is not None and is_frame_manipulated(frame) and  cameras[camera_id].is_firstconnected() == True:
+                if frame is not None and is_frame_manipulated(frame) and cameras[camera_id].is_firstconnected() == True:
                     if status["manipulated_since"] is None:
                         status["manipulated_since"] = now
                     elif now - status["manipulated_since"] > 10:
                         if disparo:
                             if status["alarm_trigger"] == None:
                                 status["alarm_trigger"] = True
-                                # alarm.trigger("Manipulación de video", camera_id)
                                 print(f"[ALERTA] Manipulación detectada en cámara {camera_id} >10s")
-                                
                                 Alarm().trigger_alarm("Manipulación detectada en cámara {camera_id}")
                 else:
                     status["manipulated_since"] = None
 
-                # if frame is None or camera_id >= len(cameras_data):
-                #     # Si no hay frame (offline), limpiamos el frame cacheado y continuamos.
-                #     PROCESSED_FRAMES.pop(camera_id, None)
-                #     continue
-                        
-
+                # OPTIMIZACIÓN CPU: Evaluar detección cada 3 fotogramas (submuestreo)
                 if motion_enabled and alarm.get_state_alarm():
-                    check_person_detection(frame, camera_id, camera_name, sensibilidad)
+                    if FRAME_COUNTERS[camera_id] % 3 == 0:
+                        check_person_detection(frame, camera_id, camera_name, sensibilidad)
 
                 if grabacion_enabled:                    
                     ## Convierte a BGR si el frame es de 1 canal

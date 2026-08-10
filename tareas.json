@@ -1,15 +1,36 @@
 [
   {
     "dia": "everyday",
-    "hora": "10:48",
+    "hora": "23:59",
+    "camara_id": "0",
+    "parametro": "deteccion_movimiento",
+    "valor": "true"
+  },
+  {
+    "dia": "everyday",
+    "hora": "21:00",
+    "camara_id": "2",
+    "parametro": "deteccion_movimiento",
+    "valor": "true"
+  },
+  {
+    "dia": "everyday",
+    "hora": "06:30",
     "camara_id": "0",
     "parametro": "deteccion_movimiento",
     "valor": "false"
   },
   {
     "dia": "everyday",
-    "hora": "11:00",
-    "camara_id": "0",
+    "hora": "07:00",
+    "camara_id": "2",
+    "parametro": "deteccion_movimiento",
+    "valor": "false"
+  },
+  {
+    "dia": "everyday",
+    "hora": "19:00",
+    "camara_id": "1",
     "parametro": "deteccion_movimiento",
     "valor": "true"
   }

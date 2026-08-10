@@ -1,6 +1,12 @@
 # Usa una imagen oficial de Python como base
 FROM python:3.9-slim
 
+# Instalar dependencias del sistema para OpenCV
+RUN apt-get update && apt-get install -y \
+    libgl1 \
+    libglib2.0-0 \
+    && rm -rf /var/lib/apt/lists/*
+    
 # Establece el directorio de trabajo dentro del contenedor
 WORKDIR /app
 

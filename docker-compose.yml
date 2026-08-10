@@ -12,3 +12,9 @@ services:
     environment:
       - PYTHONUNBUFFERED=1  # Para que los logs no se buffericen
     command: python3 run.py  # Asegúrate que el comando sea correcto para tu app
+    networks:
+      - nginx-proxy_nginx-proxy  # Cambia el nombre de la red aquí
+
+networks:
+  nginx-proxy_nginx-proxy:
+    external: true  # Indica que esta red ya existe
